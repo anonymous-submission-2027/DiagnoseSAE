@@ -1,0 +1,54 @@
+# Moral foundation of one marked value expression ([[ ]] in the text). Six-way (multi), six-way with the
+# expression quoted in the question (multi_q), quoted only, no marking (multi_qonly), and one Ja/Nein question
+# per foundation. The manual is the document run's. {span} is the expression's text.
+manual:
+  from: foundations_document.yaml
+classes:
+- Fürsorge
+- Fairness
+- Loyalität
+- Autorität
+- Reinheit
+- Freiheit
+arms:
+  multi:
+    template: |-
+      Textausschnitt:
+      {article}
+
+      Welcher moralische Wert wird an der markierten Stelle angeführt? Antworte mit genau einem Wert aus der Liste, genau so geschrieben wie dort, und gib sonst nichts aus.
+      Antwort:
+  multi_q:
+    template: |-
+      Textausschnitt:
+      {article}
+
+      Welcher moralische Wert wird an der markierten Stelle, »{span}«, angeführt? Antworte mit genau einem Wert aus der Liste, genau so geschrieben wie dort, und gib sonst nichts aus.
+      Antwort:
+  multi_qonly:
+    unmarked: true          # the question quotes the expression; the text is shown without the [[ ]] marks
+    template: |-
+      Textausschnitt:
+      {article}
+
+      Welcher moralische Wert wird mit dem Ausdruck »{span}« angeführt? Antworte mit genau einem Wert aus der Liste, genau so geschrieben wie dort, und gib sonst nichts aus.
+      Antwort:
+  yn_{name}:
+    for_each:
+      name:
+      - Fürsorge
+      - Fairness
+      - Loyalität
+      - Autorität
+      - Reinheit
+      - Freiheit
+    template: |-
+      Textausschnitt:
+      {article}
+
+      Wird an der markierten Stelle der Wert {name} (bzw. sein Gegenteil) angeführt? Antworte nur mit Ja oder Nein.
+      Antwort:
+    classes:
+    - Ja
+    - Nein
+    yesno: true

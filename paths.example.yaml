@@ -1,0 +1,7 @@
+# Copy to paths.yaml (repository root) and fill in. Every experiment reads its paths from here.
+semeval_dir: /path/to/semeval2023task3      # the SemEval-2023 Task 3 release, obtained from the organisers
+model: google/gemma-4-E4B-it                # Hugging Face id; selects the model profile (diagnose_sae.models)
+model_dir: /path/to/model/snapshot          # local directory with the model's safetensors and tokenizer files
+sae: /path/to/saes/it-chat                  # the released SAE folder: snapshot_download('anonymous-submission-2027/gemma-4-E4B-layer41-saes', allow_patterns='it-chat/*')
+activations_dir: ./activations              # extracted read-position activations (diagnose_sae/semeval/activations.py)
+outputs_dir: ./outputs                      # experiment results (JSON), tables and figures

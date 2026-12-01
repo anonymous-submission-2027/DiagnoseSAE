@@ -1,0 +1,129 @@
+_doc: 'Label sets per task. `prompt_form` is how a label is written in the prompts and answer candidates:
+  underscores become spaces. Persuasion is annotated with 23 techniques and analysed at 6 parent categories.'
+genre:
+- label: opinion
+  prompt_form: opinion
+- label: reporting
+  prompt_form: reporting
+- label: satire
+  prompt_form: satire
+topic:
+- label: Abortion
+  prompt_form: Abortion
+- label: Climate_Change
+  prompt_form: Climate Change
+- label: COVID-19
+  prompt_form: COVID-19
+- label: Migration
+  prompt_form: Migration
+- label: Russia-Ukraine_War
+  prompt_form: Russia-Ukraine War
+- label: Other
+  prompt_form: Other
+framing:
+- label: Economic
+  prompt_form: Economic
+- label: Capacity_and_resources
+  prompt_form: Capacity and resources
+- label: Morality
+  prompt_form: Morality
+- label: Fairness_and_equality
+  prompt_form: Fairness and equality
+- label: Legality_Constitutionality_and_jurisprudence
+  prompt_form: Legality Constitutionality and jurisprudence
+- label: Policy_prescription_and_evaluation
+  prompt_form: Policy prescription and evaluation
+- label: Crime_and_punishment
+  prompt_form: Crime and punishment
+- label: Security_and_defense
+  prompt_form: Security and defense
+- label: Health_and_safety
+  prompt_form: Health and safety
+- label: Quality_of_life
+  prompt_form: Quality of life
+- label: Cultural_identity
+  prompt_form: Cultural identity
+- label: Public_opinion
+  prompt_form: Public opinion
+- label: Political
+  prompt_form: Political
+- label: External_regulation_and_reputation
+  prompt_form: External regulation and reputation
+persuasion:
+  parents:
+  - Attack_on_Reputation
+  - Justification
+  - Distraction
+  - Simplification
+  - Call
+  - Manipulative_Wording
+  techniques:
+  - label: Name_Calling-Labeling
+    prompt_form: Name Calling-Labeling
+    parent: Attack_on_Reputation
+  - label: Guilt_by_Association
+    prompt_form: Guilt by Association
+    parent: Attack_on_Reputation
+  - label: Doubt
+    prompt_form: Doubt
+    parent: Attack_on_Reputation
+  - label: Appeal_to_Hypocrisy
+    prompt_form: Appeal to Hypocrisy
+    parent: Attack_on_Reputation
+  - label: Questioning_the_Reputation
+    prompt_form: Questioning the Reputation
+    parent: Attack_on_Reputation
+  - label: Flag_Waving
+    prompt_form: Flag Waving
+    parent: Justification
+  - label: Appeal_to_Authority
+    prompt_form: Appeal to Authority
+    parent: Justification
+  - label: Appeal_to_Popularity
+    prompt_form: Appeal to Popularity
+    parent: Justification
+  - label: Appeal_to_Values
+    prompt_form: Appeal to Values
+    parent: Justification
+  - label: Appeal_to_Fear-Prejudice
+    prompt_form: Appeal to Fear-Prejudice
+    parent: Justification
+  - label: Straw_Man
+    prompt_form: Straw Man
+    parent: Distraction
+  - label: Red_Herring
+    prompt_form: Red Herring
+    parent: Distraction
+  - label: Whataboutism
+    prompt_form: Whataboutism
+    parent: Distraction
+  - label: Causal_Oversimplification
+    prompt_form: Causal Oversimplification
+    parent: Simplification
+  - label: False_Dilemma-No_Choice
+    prompt_form: False Dilemma-No Choice
+    parent: Simplification
+  - label: Consequential_Oversimplification
+    prompt_form: Consequential Oversimplification
+    parent: Simplification
+  - label: Slogans
+    prompt_form: Slogans
+    parent: Call
+  - label: Conversation_Killer
+    prompt_form: Conversation Killer
+    parent: Call
+  - label: Appeal_to_Time
+    prompt_form: Appeal to Time
+    parent: Call
+  - label: Loaded_Language
+    prompt_form: Loaded Language
+    parent: Manipulative_Wording
+  - label: Obfuscation-Vagueness-Confusion
+    prompt_form: Obfuscation-Vagueness-Confusion
+    parent: Manipulative_Wording
+  - label: Exaggeration-Minimisation
+    prompt_form: Exaggeration-Minimisation
+    parent: Manipulative_Wording
+  - label: Repetition
+    prompt_form: Repetition
+    parent: Manipulative_Wording

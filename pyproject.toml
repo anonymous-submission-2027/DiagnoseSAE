@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "diagnose_sae"
+version = "0.1.0.dev0"
+description = "Where LLM annotators fail: perceive, deliver, decide and reason diagnostics at the model's read position"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Anonymous" }]  # anonymous during review; restore at publication
+dependencies = [
+    "torch>=2.4",
+    "transformers>=5.8.0",   # Gemma 4 support
+    "accelerate>=1.0",       # device_map placement
+    "safetensors>=0.5",
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "scikit-learn>=1.5",
+    "pyyaml>=6.0",
+    "tqdm>=4.66",
+]
+
+[project.scripts]
+diagnose-sae = "diagnose_sae.cli:main"
+
+[project.optional-dependencies]
+geometry = ["diptest>=0.11"]          # modality test in the genre-continuum appendix
+notebooks = [                         # examples/worked_example.ipynb (uv sync --extra notebooks)
+    "jupyterlab>=4.0", "ipykernel>=6.29", "nbconvert>=7.16", "ipywidgets>=8.1",
+    "plotly>=6.0", "kaleido>=1",      # figures (docs/figs) are plotly; kaleido writes the png
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/diagnose_sae"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]   # examples/moralization has scripts named *_test.py that are not tests
+
+[tool.ruff]
+line-length = 120
+# the Moralization Corpus example (loader and analysis scripts) is not linted
+extend-exclude = ["examples/moralization"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I"]
+# the numerical code keeps short statements on one line and uses the papers' symbols (l, I)
+ignore = ["E702", "E731", "E741"]

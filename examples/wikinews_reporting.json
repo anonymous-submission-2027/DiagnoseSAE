@@ -1,0 +1,155 @@
+{
+ "note": "30 English Wikinews articles (CC BY 2.5; politics, 2019-2022) labelled reporting by hand; their activations are in the activations dataset (wikinews/). The worked example's article is one of them.",
+ "articles": [
+  {
+   "id": "2020-united-states-presidential-election-trump-sanders-win-new-hampshire-primari",
+   "label": "reporting",
+   "n_tokens": 502
+  },
+  {
+   "id": "boris-johnson-elected-conservative-leader-slated-to-be-britain-s-next-prime-mini",
+   "label": "reporting",
+   "n_tokens": 327
+  },
+  {
+   "id": "face-coverings-to-be-mandatory-on-public-transport-in-england-from-june-15-trans",
+   "label": "reporting",
+   "n_tokens": 431
+  },
+  {
+   "id": "former-trump-advisor-paul-manafort-receives-second-sentence-in-u-s-federal-court",
+   "label": "reporting",
+   "n_tokens": 300
+  },
+  {
+   "id": "hungarian-state-owned-enterprise-acquires-hirtenberger-defence-group",
+   "label": "reporting",
+   "n_tokens": 791
+  },
+  {
+   "id": "kurds-announce-deal-with-assad-s-government-as-turkey-invades-syria-s-northeast",
+   "label": "reporting",
+   "n_tokens": 469
+  },
+  {
+   "id": "nancy-pelosi-again-elected-speaker-as-116th-u-s-congress-sworn-in",
+   "label": "reporting",
+   "n_tokens": 561
+  },
+  {
+   "id": "nyc-mayor-de-blasio-ends-us-presidential-campaign",
+   "label": "reporting",
+   "n_tokens": 437
+  },
+  {
+   "id": "president-trump-says-he-can-and-may-put-us-into-state-of-emergency-to-build-bord",
+   "label": "reporting",
+   "n_tokens": 494
+  },
+  {
+   "id": "queen-elizabeth-agrees-to-suspend-uk-parliament-ahead-of-brexit-deadline",
+   "label": "reporting",
+   "n_tokens": 580
+  },
+  {
+   "id": "scottish-court-finds-suspension-of-uk-parliament-unlawful",
+   "label": "reporting",
+   "n_tokens": 459
+  },
+  {
+   "id": "sixteen-states-sue-u-s-president-trump-to-stop-declaration-of-emergency-for-bord",
+   "label": "reporting",
+   "n_tokens": 486
+  },
+  {
+   "id": "thousands-march-in-anti-brexit-protest-london",
+   "label": "reporting",
+   "n_tokens": 427
+  },
+  {
+   "id": "u-s-house-formalizes-rules-for-trump-impeachment-proceedings",
+   "label": "reporting",
+   "n_tokens": 330
+  },
+  {
+   "id": "u-s-house-issues-subpoena-to-secretary-of-state-as-special-envoy-to-ukraine-resi",
+   "label": "reporting",
+   "n_tokens": 1144
+  },
+  {
+   "id": "u-s-house-to-decide-on-submitting-articles-of-impeachment-to-senate",
+   "label": "reporting",
+   "n_tokens": 200
+  },
+  {
+   "id": "u-s-judge-orders-release-of-president-trump-s-tax-records-appeals-court-issues-d",
+   "label": "reporting",
+   "n_tokens": 860
+  },
+  {
+   "id": "uk-prime-minister-johnson-suspends-parliament-for-five-weeks-as-brexit-deadline-",
+   "label": "reporting",
+   "n_tokens": 447
+  },
+  {
+   "id": "uk-supreme-court-rules-prorogation-of-parliament-unlawful",
+   "label": "reporting",
+   "n_tokens": 638
+  },
+  {
+   "id": "uk-urges-us-to-waive-immunity-for-diplomat-s-wife-involved-in-fatal-collision",
+   "label": "reporting",
+   "n_tokens": 721
+  },
+  {
+   "id": "united-states-military-kills-qasem-soleimani",
+   "label": "reporting",
+   "n_tokens": 885
+  },
+  {
+   "id": "us-announces-restrictions-on-flying-to-cuba",
+   "label": "reporting",
+   "n_tokens": 283
+  },
+  {
+   "id": "us-house-of-representatives-holds-two-cabinet-officers-in-criminal-contempt-of-c",
+   "label": "reporting",
+   "n_tokens": 511
+  },
+  {
+   "id": "us-house-of-representatives-impeaches-president-trump",
+   "label": "reporting",
+   "n_tokens": 387
+  },
+  {
+   "id": "us-president-trump-announces-troop-withdrawal-from-syria",
+   "label": "reporting",
+   "n_tokens": 907
+  },
+  {
+   "id": "us-president-trump-declares-covid-19-national-emergency",
+   "label": "reporting",
+   "n_tokens": 300
+  },
+  {
+   "id": "us-president-trump-grants-eleven-people-clemency",
+   "label": "reporting",
+   "n_tokens": 816
+  },
+  {
+   "id": "us-president-trump-ousts-national-security-advisor-bolton",
+   "label": "reporting",
+   "n_tokens": 351
+  },
+  {
+   "id": "us-president-trump-says-osama-bin-laden-s-son-killed",
+   "label": "reporting",
+   "n_tokens": 418
+  },
+  {
+   "id": "us-speaker-pelosi-announces-trump-impeachment-investigation",
+   "label": "reporting",
+   "n_tokens": 530
+  }
+ ]
+}

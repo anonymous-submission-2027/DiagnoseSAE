@@ -1,0 +1,183 @@
+# Prompt templates. {article} is replaced by the document text; the manual block (manual.yaml)
+# precedes the template unless the manual level is "none". The paper reads the *_label templates
+# with the full manual, inside the model's chat template; the *_q_yn_* questions quote the
+# manual's genre and frame definitions (see manual.yaml for their source).
+#
+# Several templates per task: a result that holds across wordings of the same question is about
+# the task; one that appears under a single wording is a prompt artefact.
+#
+# discovery_safe: false marks a template that spells out the class names. Those tokens are then
+# in the model's context, so a feature can respond to the word in the prompt instead of to the
+# article. Select features on discovery_safe templates and use the others as a robustness check.
+#
+# Language: the prompts are in English for every article language, matching the English label
+# set. `native` holds German and Russian translations as a control for that choice.
+#
+# Read position: always the last token of the rendered prompt, where the model starts its
+# answer. Articles are never truncated.
+
+meta:
+  read_position: last
+  article_placeholder: "{article}"
+  # Prompted extraction yields ONE vector per (document, template), not one per
+  # token, so storage is negligible next to the document-level latents; the cost
+  # is entirely in forward passes.
+
+task:
+  topic:
+    - id: topic_label
+      discovery_safe: true
+      template: "{article}\n\nTopic:"
+    - id: topic_decl
+      discovery_safe: true
+      template: "{article}\n\nThe main topic of this article is"
+    - id: topic_about          # was neutral_about; it is a topic template
+      discovery_safe: true
+      template: "{article}\n\nThis article is about"
+    - id: topic_q
+      discovery_safe: true
+      template: "{article}\n\nQuestion: What is this article mainly about?\nAnswer:"
+    - id: topic_instr
+      discovery_safe: true
+      template: "Read the following news article.\n\n{article}\n\nIn one phrase, what subject does it cover?\nAnswer:"
+
+  genre:
+    - id: genre_label
+      discovery_safe: true
+      template: "{article}\n\nGenre:"
+    - id: genre_decl
+      discovery_safe: true
+      template: "{article}\n\nThis article is best described as"
+    # --- below: the class names appear IN THE PROMPT. Robustness check only. ---
+    - id: genre_q
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Is this article reporting, opinion, or satire?\nAnswer:"
+    # --- yes/no variants of genre_q: one question per genre. They name the class, so they are not
+    # discovery-safe. Definitions as in manual.yaml.
+    - id: genre_q_yn_opinion
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Would you classify this article as opinion? (The article expresses what someone thinks or feels about a topic and tries to persuade readers to adopt a position, or to change their thinking, feeling, or actions. This includes: articles containing even a single sentence (possibly just the title) that is the author's own opinion; a speech or interview with a single politician/expert giving their views; a 'report' of what a single politician/expert said; a comprehensive overview of several politicians'/experts' views that also includes the author's own opinion or analysis; and commentary/analysis pieces in general.)\nAnswer (yes or no):"
+    - id: genre_q_yn_reporting
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Would you classify this article as reporting? (The article aims at objective news reporting: discovering, selecting, and presenting the relevant facts into a comprehensive story, without the author injecting their own opinion. This includes a comprehensive overview of what several different politicians/experts said on a matter (e.g. in a debate), including their opinions, as long as the author adds no opinion or analysis of their own.)\nAnswer (yes or no):"
+    - id: genre_q_yn_satire
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Would you classify this article as satire? (A factually incorrect article whose intent is not to deceive but to call out, ridicule, or expose behaviour seen as shameful, corrupt, or otherwise bad. It deliberately exposes real individuals, organisations, or events to ridicule, mimicking true articles while using hyperbole, absurdity, obscenity, or irony for humorous or critical effect. (A single satirical-sounding sentence inside an otherwise normal article does NOT make the whole article satire.))\nAnswer (yes or no):"
+    - id: genre_instr
+      discovery_safe: false
+      template: "Read the following news article.\n\n{article}\n\nIs the author reporting objectively, expressing an opinion, or writing satire?\nAnswer:"
+
+  framing:
+    - id: framing_label
+      discovery_safe: true
+      template: "{article}\n\nFraming:"
+    - id: framing_decl
+      discovery_safe: true
+      template: "{article}\n\nThe article frames the issue in terms of"
+    - id: framing_q
+      discovery_safe: true
+      template: "{article}\n\nQuestion: Which aspect of the issue does this article emphasise?\nAnswer:"
+    # --- yes/no variants of framing_q: one question per frame. They name the class, so they are not
+    # discovery-safe. Definitions as in manual.yaml.
+    - id: framing_q_yn_Capacity_and_resources
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of capacity and resources? (The availability of physical, human, or financial resources, and the capacity of current systems.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Crime_and_punishment
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of crime and punishment? (The effectiveness and implications of laws and their enforcement.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Cultural_identity
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of cultural identity? (Traditions, customs, or values of a social group in relation to a policy issue.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Economic
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of economic? (Costs, benefits, or other financial implications.)\nAnswer (yes or no):"
+    - id: framing_q_yn_External_regulation_and_reputation
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of external regulation and reputation? (International reputation or foreign policy.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Fairness_and_equality
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of fairness and equality? (The balance or distribution of rights, responsibilities, and resources.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Health_and_safety
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of health and safety? (Health care, sanitation, and public safety.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Legality_Constitutionality_and_jurisprudence
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of legality constitutionality and jurisprudence? (Rights, freedoms, and authority of individuals, corporations, and government.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Morality
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of morality? (Religious or ethical implications.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Policy_prescription_and_evaluation
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of policy prescription and evaluation? (Discussion of specific policies aimed at addressing a problem.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Political
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of political? (Considerations related to politics and politicians, including lobbying, elections, and attempts to sway voters.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Public_opinion
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of public opinion? (Attitudes and opinions of the general public, including polling and demographics.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Quality_of_life
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of quality of life? (Threats and opportunities for the individual's wealth, happiness, and well-being.)\nAnswer (yes or no):"
+    - id: framing_q_yn_Security_and_defense
+      discovery_safe: false
+      template: "{article}\n\nQuestion: Does this article frame the issue in terms of security and defense? (Threats to the welfare of the individual, community, or nation.)\nAnswer (yes or no):"
+
+  # Persuasion is annotated on SPANS (median 23 characters, ~6 tokens), so a
+  # document-level prompt cannot address it at the annotated granularity. These
+  # are for the document-level question "does this article use persuasion
+  # techniques at all"; the span-level work pools per-token latents over gold
+  # span ranges instead and does not use prompts.
+  persuasion:
+    - id: persuasion_decl
+      discovery_safe: true
+      template: "{article}\n\nTo persuade the reader, this article uses"
+    - id: persuasion_q
+      discovery_safe: true
+      template: "{article}\n\nQuestion: What persuasion techniques does this article use?\nAnswer:"
+
+# --- native-language CONTROL (de, ru) --------------------------------------
+# Same templates, translated. Two languages only: one Latin script, one Cyrillic.
+# If the prompted representation behaves differently under a native prompt, the
+# English-prompt results are confounded by instruction-following features and
+# must be reported as such.
+native:
+  fr:
+    topic_label: "{article}\n\nSujet :"
+    topic_decl: "{article}\n\nLe sujet principal de cet article est"
+    topic_about: "{article}\n\nCet article parle de"
+    topic_q: "{article}\n\nQuestion : De quoi parle principalement cet article ?\nRéponse :"
+    genre_label: "{article}\n\nGenre :"
+    genre_decl: "{article}\n\nCet article se décrit le mieux comme"
+    genre_q: "{article}\n\nQuestion : Cet article est-il un reportage, une opinion ou une satire ?\nRéponse :"
+  it:
+    topic_label: "{article}\n\nArgomento:"
+    topic_decl: "{article}\n\nL'argomento principale di questo articolo è"
+    topic_about: "{article}\n\nQuesto articolo parla di"
+    topic_q: "{article}\n\nDomanda: Di cosa parla principalmente questo articolo?\nRisposta:"
+    genre_label: "{article}\n\nGenere:"
+    genre_decl: "{article}\n\nQuesto articolo si descrive meglio come"
+    genre_q: "{article}\n\nDomanda: Questo articolo è cronaca, opinione o satira?\nRisposta:"
+  pl:
+    topic_label: "{article}\n\nTemat:"
+    topic_decl: "{article}\n\nGłównym tematem tego artykułu jest"
+    topic_about: "{article}\n\nTen artykuł dotyczy"
+    topic_q: "{article}\n\nPytanie: O czym głównie jest ten artykuł?\nOdpowiedź:"
+    genre_label: "{article}\n\nGatunek:"
+    genre_decl: "{article}\n\nTen artykuł najlepiej opisać jako"
+    genre_q: "{article}\n\nPytanie: Czy to reportaż, opinia czy satyra?\nOdpowiedź:"
+  de:
+    topic_label: "{article}\n\nThema:"
+    topic_decl: "{article}\n\nDas Hauptthema dieses Artikels ist"
+    topic_about: "{article}\n\nIn diesem Artikel geht es um"
+    topic_q: "{article}\n\nFrage: Worum geht es in diesem Artikel hauptsächlich?\nAntwort:"
+    genre_label: "{article}\n\nGenre:"
+    genre_decl: "{article}\n\nDieser Artikel lässt sich am besten beschreiben als"
+    genre_q: "{article}\n\nFrage: Ist dieser Artikel Berichterstattung, Meinung oder Satire?\nAntwort:"
+  ru:
+    topic_label: "{article}\n\nТема:"
+    topic_decl: "{article}\n\nГлавная тема этой статьи —"
+    topic_about: "{article}\n\nЭта статья о"
+    topic_q: "{article}\n\nВопрос: О чём в основном эта статья?\nОтвет:"
+    genre_label: "{article}\n\nЖанр:"
+    genre_decl: "{article}\n\nЭту статью лучше всего описать как"
+    genre_q: "{article}\n\nВопрос: Это репортаж, мнение или сатира?\nОтвет:"

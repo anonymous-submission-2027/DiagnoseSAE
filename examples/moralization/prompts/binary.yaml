@@ -1,0 +1,28 @@
+# Binary moralisation detection (Ja / Nein). Two arms: the corpus's definition with its checklist, and the
+# definition alone. German, built from the corpus's annotation manual.
+manual: |-
+  Aufgabe: Entscheide, ob der folgende Textausschnitt eine Moralisierung nach der folgenden Definition enthält.
+
+  Unter moralisierenden Sprachhandlungen (Moralisierungen) verstehen wir diskursstrategische Verfahren, in denen Aussagen und damit einhergehende Forderungen mit Hilfe von auf moralische Werte verweisendem Vokabular (wie beispielsweise Freiheit, Sicherheit oder helfen, aber auch negative Wörter wie ungerecht, verleumden, Krieg) untermauert werden, mit dem Ziel, die Gültigkeit der Aussage und die Legitimität der Forderung als ebenso unhintergehbar darzustellen. Es geht also um Argumentationen mithilfe von Moralwerten.
+
+  Checkliste Moralisierung:
+  1. Moralvokabular: Es wird auf einen (positiven oder negativen) moralischen Wert verwiesen. Dies kann mithilfe verschiedener Wortarten geschehen (Nomen: Freiheit; Verb: helfen; Adjektiv: solidarisch). Die Moralvokabeln können dabei entweder ganz direkt auf (positive oder negative) moralische Werte verweisen (Solidarität, Ungerechtigkeit) oder auf Zustände, die aus moralischen Gründen abzulehnen oder zu begrüßen sind (Kinderarmut, Krieg, Spenden).
+  2. Es gibt eine Forderung (bzw. ein Argument), die allerdings auch implizit bleiben kann (was häufig der Fall ist). Beispiele: "Wir brauchen in öffentlichen Gebäuden mehr Überwachungskameras, um für die Sicherheit unserer Mitarbeiter zu garantieren." Hier ist die (explizite) Forderung, mehr Überwachungskameras zu installieren. "Frauen verdienen immer noch weniger als Männer, obwohl im Artikel 3 des Grundgesetzes verfassungsmäßig die Gleichstellung von Mann und Frau verankert ist." Hier ist die implizite Forderung, dass Frauen genauso viel verdienen sollen wie Männer.
+  3. Die Moralvokabel trägt zur Unterstützung der Forderung bei: Weil der moralische Wert unumstritten ist (Gerechtigkeit ist gut, Kinderarmut ist schlecht), erscheint auch die damit verknüpfte Forderung gerechtfertigt bzw. unhintergehbar. Es wird nicht unterschieden zwischen angemessenen und unangemessenen Moralisierungen. "Wir brauchen strengere Gesetze, um rassistisch motivierte Gewalt zu verhindern." Rassistisch motivierte Gewalt ist schlecht, daher ist die Forderung nach strengeren Gesetzen legitim, wenn diese die Gewalt eindämmen. "Wir sollten eine Obergrenze für Flüchtlinge einführen, um unseren Bürgern ein sicheres Deutschland zu gewährleisten." Sicherheit ist gut, daher ist die Forderung nach einer Obergrenze für Flüchtlinge legitim, wenn auf diese Weise für mehr Sicherheit gesorgt wird.
+template: |-
+  Textausschnitt:
+  {article}
+
+  Enthält der Textausschnitt eine Moralisierung? Antworte nur mit Ja oder Nein und gib sonst nichts aus.
+  Antwort:
+classes:
+- Ja
+- Nein
+yesno: true
+arms:
+  manual: {}
+  basic:
+    manual: |-
+      Aufgabe: Entscheide, ob der folgende Textausschnitt eine Moralisierung nach der folgenden Definition enthält.
+
+      Unter moralisierenden Sprachhandlungen (Moralisierungen) verstehen wir diskursstrategische Verfahren, in denen Aussagen und damit einhergehende Forderungen mit Hilfe von auf moralische Werte verweisendem Vokabular (wie beispielsweise Freiheit, Sicherheit oder helfen, aber auch negative Wörter wie ungerecht, verleumden, Krieg) untermauert werden, mit dem Ziel, die Gültigkeit der Aussage und die Legitimität der Forderung als ebenso unhintergehbar darzustellen. Es geht also um Argumentationen mithilfe von Moralwerten.

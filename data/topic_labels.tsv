@@ -1,0 +1,1927 @@
+id	language	split	muse	qwen	deepseek	claude	agree	label
+222	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2210	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2214	de	dev	Migration	Migration	Migration		3	Migration
+2216	de	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2219	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2221	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2222	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2223	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2224	de	dev	Migration	Migration	Migration		3	Migration
+2230	de	dev	Other	Other	Other	Other	3	Other
+2233	de	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2237	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2238	de	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2243	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2250	de	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2251	de	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2260	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2262	de	dev	Migration	Migration	Migration		3	Migration
+2267	de	dev	Other	Other	Other		3	Other
+2278	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2279	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2280	de	dev	Climate_Change	Other	Climate_Change	Climate_Change	2	Climate_Change
+2281	de	dev	Other	Other	Other		3	Other
+2285	de	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2291	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2298	de	dev	Other	Other	Other		3	Other
+22100	de	dev	Other	Other	Other		3	Other
+22105	de	dev	Russia-Ukraine_War	Abortion	Other	Russia-Ukraine_War	1	Russia-Ukraine_War
+22109	de	dev	Migration	Other	Other	Other	2	Other
+22111	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22127	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22130	de	dev	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+22131	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22135	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22140	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22149	de	dev	Other	Other	Other	Other	3	Other
+22161	de	dev	Migration	Migration	Migration		3	Migration
+22174	de	dev	Other	Other	Other		3	Other
+22176	de	dev	Other	Other	Other		3	Other
+22181	de	dev	Migration	Migration	Migration		3	Migration
+22185	de	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+22188	de	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+22191	de	dev	Other	Other	Other	Other	3	Other
+22192	de	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22194	de	dev	Other	Other	Other		3	Other
+321	de	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+322	de	test	Other	Other	Other		3	Other
+323	de	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+324	de	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+325	de	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+326	de	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+327	de	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+328	de	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+329	de	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3210	de	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3211	de	test	Other	Other	Other		3	Other
+3212	de	test	Other	Other	Other		3	Other
+3213	de	test	Other	Other	Other		3	Other
+3214	de	test	Other	Other	Other		3	Other
+3215	de	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3216	de	test	Other	Other	Other		3	Other
+3217	de	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3218	de	test	Other	Other	Other		3	Other
+3219	de	test	Other	Other	Other		3	Other
+3220	de	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3221	de	test	Other	Other	Other		3	Other
+3222	de	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3223	de	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3224	de	test	Other	Other	Other	Other	3	Other
+3225	de	test	Migration	Migration	Migration		3	Migration
+3226	de	test	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+3227	de	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3228	de	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3229	de	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3230	de	test	Other	Other	Other	Other	3	Other
+3231	de	test	Other	Other	Other		3	Other
+3232	de	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3233	de	test	Other	Other	Other		3	Other
+3234	de	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3235	de	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3236	de	test	Other	Other	Other		3	Other
+3237	de	test	Other	Other	Other		3	Other
+3238	de	test	Other	Other	Other		3	Other
+3239	de	test	Other	Other	Other	Other	3	Other
+3240	de	test	Other	Other	Other		3	Other
+3241	de	test	Other	Other	Other	Other	3	Other
+3242	de	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3243	de	test	Migration	Migration	Migration		3	Migration
+3244	de	test	Migration	Migration	Migration		3	Migration
+3245	de	test	Other	Other	Other		3	Other
+3246	de	test	Other	Other	Other	Other	3	Other
+3247	de	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3248	de	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3249	de	test	Migration	Migration	Migration		3	Migration
+3250	de	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+221	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+223	de	train	Other	Other	Other		3	Other
+224	de	train	Other	Other	Other		3	Other
+225	de	train	Other	Other	Other		3	Other
+226	de	train	Other	Other	Other		3	Other
+227	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+228	de	train	Migration	Migration	Migration		3	Migration
+229	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+2211	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2212	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2213	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2215	de	train	Migration	Migration	Migration	Migration	3	Migration
+2217	de	train	Other	Other	Other	Climate_Change	3	Other
+2218	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2220	de	train	Russia-Ukraine_War	Other	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2225	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+2226	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2227	de	train	Climate_Change	Climate_Change	Other	Climate_Change	2	Climate_Change
+2228	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2229	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2231	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2232	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2234	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2235	de	train	Other	Other	Other	Other	3	Other
+2236	de	train	Other	Other	Other		3	Other
+2239	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2240	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2241	de	train	Migration	Migration	Migration		3	Migration
+2242	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2244	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2245	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2246	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+2247	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2248	de	train	Migration	Migration	Migration		3	Migration
+2249	de	train	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Other	2	Other
+2252	de	train	Other	Abortion	Other	Other	2	Other
+2253	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2254	de	train	Russia-Ukraine_War	Other	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2255	de	train	Other	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2256	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2257	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2258	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2259	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2261	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2263	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2264	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2265	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2266	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2268	de	train	Migration	Migration	Migration		3	Migration
+2269	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2270	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2271	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2272	de	train	Other	Other	Other	Other	3	Other
+2273	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2274	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2275	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2276	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2277	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2282	de	train	COVID-19	Other	COVID-19	COVID-19	2	COVID-19
+2283	de	train	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2284	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2286	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2287	de	train	Climate_Change	Abortion	Climate_Change	Climate_Change	2	Climate_Change
+2288	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2289	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2290	de	train	Other	Other	Other	Other	3	Other
+2292	de	train	Other	Other	Other		3	Other
+2293	de	train	Migration	Migration	Migration		3	Migration
+2294	de	train	Other	Other	Other		3	Other
+2295	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2296	de	train	Other	Other	Other	Other	3	Other
+2299	de	train	Other	Other	Other		3	Other
+22101	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22102	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22103	de	train	Abortion	Abortion	Abortion		3	Abortion
+22104	de	train	Other	Other	Other		3	Other
+22106	de	train	Other	Abortion	Other	Climate_Change	2	Climate_Change
+22107	de	train	Climate_Change	Climate_Change	Climate_Change	Climate_Change	3	Climate_Change
+22108	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22110	de	train	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+22112	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+22114	de	train	Other	Other	Other		3	Other
+22115	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+22116	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22117	de	train	Other	Other	Other		3	Other
+22119	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+22120	de	train	Russia-Ukraine_War	Abortion	Other	Other	1	Other
+22121	de	train	Other	Other	Other		3	Other
+22122	de	train	Other	Other	Other		3	Other
+22123	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+22124	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22125	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22128	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+22129	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22132	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22133	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22134	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22136	de	train	COVID-19	COVID-19	COVID-19	COVID-19	3	COVID-19
+22137	de	train	Other	Other	Other	Other	3	Other
+22138	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+22139	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22141	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+22142	de	train	Other	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+22143	de	train	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+22144	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22145	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22148	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22158	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+22164	de	train	Migration	Migration	Migration		3	Migration
+22168	de	train	Other	Other	Other	Other	3	Other
+22169	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22170	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22171	de	train	Other	Other	Other		3	Other
+22172	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+22173	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22175	de	train	Other	Other	Other		3	Other
+22177	de	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+22178	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+22179	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+22180	de	train	Other	Other	Other		3	Other
+22182	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22183	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22184	de	train	Other	Other	Other		3	Other
+22186	de	train	Climate_Change	Climate_Change	Other	Climate_Change	2	Climate_Change
+22187	de	train	Other	Other	Other	Other	3	Other
+22189	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Other	2	Other
+22190	de	train	Other	Other	Other	Climate_Change	3	Other
+22193	de	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+22195	de	train	Other	Other	Other		3	Other
+22196	de	train	Other	Other	Other	Other	3	Other
+22197	de	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+22198	de	train	Other	Other	Other		3	Other
+813452859	en	dev	Other	Other	Other		3	Other
+813494037	en	dev	Other	Other	Other		3	Other
+813547724	en	dev	Other	Other	Other		3	Other
+813552066	en	dev	Other	Other	Other		3	Other
+813601978	en	dev	Other	Other	Other		3	Other
+813602345	en	dev	Other	Other	Other		3	Other
+813603860	en	dev	Other	Other	Other		3	Other
+813623212	en	dev	Other	Other	Other		3	Other
+813714967	en	dev	Migration	Migration	Migration		3	Migration
+813949697	en	dev	Other	Other	Other		3	Other
+813953273	en	dev	Other	Other	Other		3	Other
+813953435	en	dev	Other	Other	Other		3	Other
+813992175	en	dev	Other	Other	Other		3	Other
+814251296	en	dev	Other	Other	Other		3	Other
+814371058	en	dev	Other	Other	Other		3	Other
+814403543	en	dev	Other	Other	Other		3	Other
+814403783	en	dev	Other	Other	Other		3	Other
+814403875	en	dev	Other	Other	Other		3	Other
+814404002	en	dev	Other	Other	Other		3	Other
+814427361	en	dev	Other	Other	Other		3	Other
+814435435	en	dev	Other	Other	Other		3	Other
+814630609	en	dev	Other	Other	Other		3	Other
+815412286	en	dev	Other	Other	Other		3	Other
+815858385	en	dev	Other	Other	Other		3	Other
+816460196	en	dev	Other	Other	Other		3	Other
+816720060	en	dev	Other	Other	Other		3	Other
+817147979	en	dev	Other	Other	Other		3	Other
+817176202	en	dev	Other	Other	Other		3	Other
+817190270	en	dev	Other	Other	Other		3	Other
+817408115	en	dev	Other	Other	Other		3	Other
+817449755	en	dev	Other	Other	Other		3	Other
+818141325	en	dev	Other	Other	Other		3	Other
+820419869	en	dev	Other	Other	Other		3	Other
+820791520	en	dev	Other	Other	Other		3	Other
+821040551	en	dev	Other	Other	Other		3	Other
+822220578	en	dev	Other	Other	Other		3	Other
+822295249	en	dev	Migration	Other	Other	Other	2	Other
+822942601	en	dev	Other	Other	Other	Other	3	Other
+824256050	en	dev	Other	Other	Other		3	Other
+824350729	en	dev	Other	Other	Other		3	Other
+824658990	en	dev	Other	Other	Other		3	Other
+824684605	en	dev	Other	Other	Other		3	Other
+828866387	en	dev	Other	Other	Other		3	Other
+829267754	en	dev	Other	Other	Other		3	Other
+829815104	en	dev	Migration	Other	Other	Other	2	Other
+830153674	en	dev	Other	Other	Other		3	Other
+830274102	en	dev	Other	Other	Other		3	Other
+830359136	en	dev	Other	Other	Other		3	Other
+830359423	en	dev	Other	Other	Other		3	Other
+830821478	en	dev	Other	Other	Other		3	Other
+832269185	en	dev	Other	Other	Other		3	Other
+832918490	en	dev	Other	Other	Other		3	Other
+832920387	en	dev	Other	Other	Other		3	Other
+832926076	en	dev	Other	Other	Other		3	Other
+832931332	en	dev	Other	Other	Other		3	Other
+832933796	en	dev	Other	Other	Other		3	Other
+832934428	en	dev	Other	Other	Other		3	Other
+832940138	en	dev	Other	Other	Other		3	Other
+832941978	en	dev	Other	Other	Other		3	Other
+832947554	en	dev	Other	Other	Other		3	Other
+832947600	en	dev	Other	Other	Other		3	Other
+832947852	en	dev	Other	Other	Other		3	Other
+832948083	en	dev	Other	Other	Other		3	Other
+832956618	en	dev	Other	Other	Other		3	Other
+832971448	en	dev	Other	Other	Other		3	Other
+832984694	en	dev	Other	Other	Other		3	Other
+833013834	en	dev	Other	Other	Other		3	Other
+833018464	en	dev	Other	Other	Other		3	Other
+833021113	en	dev	Other	Other	Other		3	Other
+833024133	en	dev	Other	Other	Other		3	Other
+833024696	en	dev	Other	Other	Other		3	Other
+833028146	en	dev	Other	Other	Other		3	Other
+833028680	en	dev	Other	Other	Other		3	Other
+833028932	en	dev	Other	Other	Other		3	Other
+833032366	en	dev	Other	Other	Other		3	Other
+833036176	en	dev	Other	Other	Other		3	Other
+833040400	en	dev	Other	Other	Other		3	Other
+833041409	en	dev	Other	Other	Other		3	Other
+833050243	en	dev	Other	Other	Other		3	Other
+833052347	en	dev	Other	Other	Other		3	Other
+833053628	en	dev	Other	Other	Other		3	Other
+833053676	en	dev	Other	Other	Other		3	Other
+833067493	en	dev	Other	Other	Other		3	Other
+311	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+312	en	test	Migration	Migration	Migration		3	Migration
+313	en	test	Other	Other	Other	Other	3	Other
+314	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+315	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+316	en	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+317	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+318	en	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+319	en	test	Other	Other	Other		3	Other
+3110	en	test	Other	Other	Other	Climate_Change	3	Other
+3111	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3112	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3113	en	test	COVID-19	Abortion	COVID-19	Other	2	Other
+3114	en	test	Other	Other	Other		3	Other
+3115	en	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3116	en	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3117	en	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3118	en	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3119	en	test	Abortion	Abortion	Abortion		3	Abortion
+3120	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3121	en	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3122	en	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3123	en	test	Other	Other	Other		3	Other
+3124	en	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3125	en	test	Climate_Change	Other	Other	Other	2	Other
+3126	en	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3127	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3128	en	test	Other	Other	Other		3	Other
+3129	en	test	Other	Other	Other	Other	3	Other
+3130	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3131	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3132	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3133	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3134	en	test	Other	Other	Other	Other	3	Other
+3135	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3136	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3137	en	test	Other	Other	Other		3	Other
+3138	en	test	Other	Other	Other		3	Other
+3139	en	test	Other	Other	Other		3	Other
+3140	en	test	Migration	Migration	Migration		3	Migration
+3141	en	test	Other	Other	Other		3	Other
+3142	en	test	Other	Other	Other		3	Other
+3143	en	test	Other	Other	Other	Other	3	Other
+3144	en	test	Other	Other	Other		3	Other
+3145	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3146	en	test	Migration	Migration	Migration		3	Migration
+3147	en	test	Climate_Change	Abortion	Climate_Change	Climate_Change	2	Climate_Change
+3148	en	test	Other	Other	Other		3	Other
+3149	en	test	Other	Other	Other		3	Other
+3150	en	test	Other	Other	Other		3	Other
+3151	en	test	Other	Other	Other		3	Other
+3152	en	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3153	en	test	Other	Other	Other		3	Other
+3154	en	test	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+111111111	en	train	Other	Other	Other		3	Other
+111111112	en	train	Other	Migration	Migration	Other	2	Other
+111111113	en	train	Migration	Migration	Migration		3	Migration
+111111114	en	train	Migration	Migration	Migration		3	Migration
+111111115	en	train	Other	Other	Other		3	Other
+111111117	en	train	Other	Other	Other		3	Other
+111111121	en	train	Other	Other	Other		3	Other
+111111122	en	train	Other	Other	Other		3	Other
+111111123	en	train	Other	Other	Other		3	Other
+111111131	en	train	Other	Other	Other		3	Other
+111111132	en	train	Other	Other	Other		3	Other
+111111133	en	train	Other	Other	Other		3	Other
+111111134	en	train	Other	Other	Other		3	Other
+111111135	en	train	Other	Other	Other		3	Other
+111111136	en	train	Other	Other	Other		3	Other
+111111137	en	train	Other	Other	Other		3	Other
+694327499	en	train	Other	Other	Other		3	Other
+694356862	en	train	Other	Other	Other		3	Other
+695108099	en	train	Other	Other	Other		3	Other
+695833178	en	train	Other	Other	Other		3	Other
+696246189	en	train	Other	Other	Other		3	Other
+696264594	en	train	Other	Other	Other	Other	3	Other
+696694316	en	train	Other	Other	Other		3	Other
+696735702	en	train	Other	Other	Other		3	Other
+697063039	en	train	Other	Other	Other		3	Other
+697444415	en	train	Other	Other	Other		3	Other
+697454736	en	train	Other	Other	Other		3	Other
+697959084	en	train	Other	Other	Other		3	Other
+697996062	en	train	Migration	Migration	Migration		3	Migration
+698018235	en	train	Other	Other	Other		3	Other
+698092698	en	train	Other	Other	Other		3	Other
+698503276	en	train	Other	Other	Other		3	Other
+698719689	en	train	Other	Other	Other		3	Other
+698780559	en	train	Other	Other	Other		3	Other
+699142854	en	train	Other	Other	Other		3	Other
+699291100	en	train	Other	Other	Other		3	Other
+699478811	en	train	Other	Other	Other		3	Other
+700387229	en	train	Other	Other	Other		3	Other
+700461600	en	train	Other	Other	Other		3	Other
+700662577	en	train	Other	Other	Other		3	Other
+701225819	en	train	Other	Other	Other		3	Other
+701299732	en	train	Other	Other	Other	Other	3	Other
+701447437	en	train	Other	Other	Other		3	Other
+701553469	en	train	Other	Other	Other		3	Other
+701837665	en	train	Other	Other	Other		3	Other
+701933838	en	train	Migration	Migration	Migration		3	Migration
+701939679	en	train	Other	Other	Other		3	Other
+702077434	en	train	Other	Other	Other		3	Other
+702077783	en	train	Other	Other	Other		3	Other
+702111021	en	train	Migration	Migration	Migration		3	Migration
+703056647	en	train	Other	Other	Other		3	Other
+703698295	en	train	Other	Other	Other		3	Other
+703806098	en	train	Other	Other	Other		3	Other
+703821117	en	train	Other	Other	Other		3	Other
+704591553	en	train	Other	Other	Other		3	Other
+704856340	en	train	Other	Other	Other		3	Other
+705035735	en	train	Other	Other	Other	Other	3	Other
+705409419	en	train	Other	Other	Other	Other	3	Other
+706088110	en	train	Migration	Migration	Migration		3	Migration
+706501640	en	train	Other	Other	Other	Other	3	Other
+706600938	en	train	Other	Other	Other		3	Other
+706636401	en	train	Other	Other	Other		3	Other
+706661242	en	train	Other	Other	Other		3	Other
+706777811	en	train	Other	Other	Other	Other	3	Other
+707451080	en	train	Other	Other	Other		3	Other
+707566605	en	train	Other	Other	Other		3	Other
+707772906	en	train	Other	Other	Other		3	Other
+708071969	en	train	Other	Other	Other	Other	3	Other
+708487008	en	train	Other	Other	Other		3	Other
+708561738	en	train	Other	Other	Other		3	Other
+709732928	en	train	Other	Other	Other		3	Other
+710100700	en	train	Migration	Migration	Migration		3	Migration
+710376094	en	train	Other	Other	Other		3	Other
+711566593	en	train	Migration	Migration	Migration		3	Migration
+711596363	en	train	Migration	Migration	Migration		3	Migration
+711622457	en	train	Other	Migration	Other	Other	2	Other
+711716996	en	train	Migration	Migration	Migration		3	Migration
+711964584	en	train	Other	Other	Other	Other	3	Other
+712382330	en	train	Other	Other	Other		3	Other
+713130996	en	train	Other	Other	Migration	Migration	2	Migration
+715588833	en	train	Other	Other	Other		3	Other
+715790840	en	train	Other	Other	Other		3	Other
+716469423	en	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+718312499	en	train	Other	Other	Other		3	Other
+718595845	en	train	Other	Other	Other		3	Other
+721406153	en	train	Other	Other	Other		3	Other
+721710340	en	train	Migration	Migration	Migration		3	Migration
+721890296	en	train	Migration	Migration	Migration		3	Migration
+722507879	en	train	Other	Other	Other		3	Other
+722512241	en	train	Other	Other	Other		3	Other
+723501118	en	train	Migration	Migration	Migration		3	Migration
+723537899	en	train	Other	Other	Other		3	Other
+723793978	en	train	Other	Other	Other	Migration	3	Other
+723823436	en	train	Migration	Other	Migration	Migration	2	Migration
+723844295	en	train	Other	Other	Other		3	Other
+723883127	en	train	Other	Other	Other		3	Other
+724095467	en	train	Other	Other	Other		3	Other
+724095598	en	train	Other	Other	Other		3	Other
+724791253	en	train	Other	Other	Other	Other	3	Other
+725238842	en	train	Migration	Other	Migration	Migration	2	Migration
+725276027	en	train	Migration	Migration	Migration		3	Migration
+725498022	en	train	Other	Other	Other		3	Other
+725731328	en	train	Other	Other	Other		3	Other
+725824328	en	train	Other	Other	Other		3	Other
+727174208	en	train	Other	Other	Other		3	Other
+727405181	en	train	Other	Other	Other		3	Other
+727497152	en	train	Other	Other	Other		3	Other
+727569885	en	train	Other	Other	Other		3	Other
+727634031	en	train	Other	Other	Other		3	Other
+727658675	en	train	Other	Other	Other		3	Other
+727736557	en	train	Other	Other	Other		3	Other
+727869189	en	train	Other	Other	Other		3	Other
+728153988	en	train	Migration	Migration	Migration		3	Migration
+728169864	en	train	Other	Other	Other		3	Other
+728343601	en	train	Other	Other	Other		3	Other
+728680557	en	train	Other	Other	Other		3	Other
+728758697	en	train	Other	Other	Other		3	Other
+728972961	en	train	Other	Other	Other		3	Other
+729303442	en	train	Other	Other	Other		3	Other
+729348908	en	train	Other	Other	Other		3	Other
+729368012	en	train	Other	Other	Other		3	Other
+729410793	en	train	Other	Other	Other		3	Other
+729549972	en	train	Other	Other	Other		3	Other
+729561658	en	train	Other	Other	Other		3	Other
+729578579	en	train	Other	Other	Other		3	Other
+729581752	en	train	Other	Other	Other	Climate_Change	3	Other
+729651527	en	train	Other	Other	Other		3	Other
+729668796	en	train	Migration	Migration	Migration		3	Migration
+729670169	en	train	Other	Other	Other		3	Other
+729700539	en	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+729940206	en	train	Other	Other	Other		3	Other
+730019938	en	train	Other	Other	Other		3	Other
+730036755	en	train	Other	Other	Other		3	Other
+730061195	en	train	Other	Other	Other		3	Other
+730081389	en	train	Other	Other	Other		3	Other
+730093263	en	train	Other	Other	Other		3	Other
+730149656	en	train	Other	Other	Other		3	Other
+730222442	en	train	Other	Other	Other		3	Other
+730237078	en	train	Other	Other	Other		3	Other
+730246508	en	train	Other	Other	Other		3	Other
+730268758	en	train	Other	Other	Other		3	Other
+730269378	en	train	Other	Other	Other		3	Other
+730389374	en	train	Other	Other	Other		3	Other
+730559808	en	train	Other	Other	Other		3	Other
+730573740	en	train	Other	Other	Other		3	Other
+730865684	en	train	Other	Other	Other		3	Other
+731063195	en	train	Other	Other	Other		3	Other
+731178960	en	train	Other	Other	Other		3	Other
+731511020	en	train	Other	Other	Other		3	Other
+731513824	en	train	Other	Other	Other		3	Other
+731762731	en	train	Other	Other	Other	Other	3	Other
+731927633	en	train	Migration	Migration	Migration		3	Migration
+732154721	en	train	Migration	Migration	Migration		3	Migration
+732610971	en	train	Migration	Migration	Migration		3	Migration
+732708002	en	train	Other	Other	Other		3	Other
+733754480	en	train	Other	Other	Other		3	Other
+734265267	en	train	Migration	Migration	Migration		3	Migration
+735090638	en	train	Migration	Migration	Migration		3	Migration
+735265649	en	train	Migration	Migration	Migration		3	Migration
+735815173	en	train	Other	Other	Other		3	Other
+735815503	en	train	Migration	Migration	Migration		3	Migration
+735855251	en	train	Migration	Migration	Migration		3	Migration
+736231219	en	train	Other	Other	Other		3	Other
+736757214	en	train	Migration	Migration	Migration		3	Migration
+737194975	en	train	Other	Other	Other		3	Other
+737255982	en	train	Other	Other	Other		3	Other
+737457870	en	train	Other	Other	Other		3	Other
+738028498	en	train	Other	Other	Other	Other	3	Other
+738060046	en	train	Migration	Migration	Migration		3	Migration
+738207834	en	train	Other	Other	Other		3	Other
+738361208	en	train	Other	Other	Other		3	Other
+738442776	en	train	Other	Other	Other		3	Other
+738447109	en	train	Other	Other	Other		3	Other
+738542398	en	train	Other	Other	Other		3	Other
+738781754	en	train	Other	Other	Other		3	Other
+739091070	en	train	Migration	Migration	Migration		3	Migration
+739140767	en	train	Migration	Migration	Migration		3	Migration
+740235127	en	train	Other	Other	Other		3	Other
+740808926	en	train	Migration	Migration	Migration		3	Migration
+741655444	en	train	Other	Other	Other		3	Other
+741802985	en	train	Other	Other	Other	Other	3	Other
+741896049	en	train	Migration	Migration	Migration		3	Migration
+741923579	en	train	Other	Other	Other		3	Other
+754111899	en	train	Other	Other	Other		3	Other
+754131438	en	train	Other	Other	Other		3	Other
+754179642	en	train	Other	Other	Other		3	Other
+754231597	en	train	Other	Other	Other		3	Other
+754348478	en	train	Other	Other	Other		3	Other
+754402671	en	train	Other	Other	Other		3	Other
+754508491	en	train	Other	Other	Other		3	Other
+755170235	en	train	Other	Other	Other		3	Other
+755393220	en	train	Other	Other	Other		3	Other
+755459860	en	train	Other	Other	Other		3	Other
+755814432	en	train	Other	Other	Other		3	Other
+756114837	en	train	Other	Other	Other	Other	3	Other
+757171650	en	train	Other	Other	Other		3	Other
+757243988	en	train	Other	Other	Other		3	Other
+757611486	en	train	Other	Other	Other		3	Other
+757713354	en	train	Other	Other	Other		3	Other
+757843275	en	train	Other	Other	Other		3	Other
+757964238	en	train	Other	Other	Other		3	Other
+758385628	en	train	Other	Other	Other		3	Other
+758386255	en	train	Other	Other	Other		3	Other
+758469195	en	train	Other	Other	Other		3	Other
+758472954	en	train	Other	Other	Other		3	Other
+758512204	en	train	Other	Other	Other		3	Other
+758669180	en	train	Other	Other	Other		3	Other
+758756657	en	train	Other	Other	Other		3	Other
+758812201	en	train	Other	Other	Other		3	Other
+758882558	en	train	Other	Other	Other		3	Other
+759468687	en	train	Other	Other	Other		3	Other
+759478604	en	train	Other	Other	Other		3	Other
+761334950	en	train	Other	Other	Other		3	Other
+761546223	en	train	Other	Other	Other		3	Other
+761564397	en	train	Other	Other	Other		3	Other
+761568202	en	train	Other	Other	Other		3	Other
+761575506	en	train	Other	Other	Other		3	Other
+761610997	en	train	Other	Other	Other	Other	3	Other
+761674108	en	train	Other	Other	Other	Other	3	Other
+761722669	en	train	Other	Other	Other		3	Other
+761780613	en	train	Other	Other	Other		3	Other
+761874505	en	train	Other	Other	Other		3	Other
+761955563	en	train	Other	Other	Other	Other	3	Other
+761968851	en	train	Migration	Migration	Migration		3	Migration
+761969038	en	train	Migration	Abortion	Migration	Migration	2	Migration
+761969692	en	train	Migration	Migration	Migration		3	Migration
+762147609	en	train	Other	Other	Other		3	Other
+762152527	en	train	Other	Other	Other		3	Other
+762160164	en	train	Other	Other	Other		3	Other
+762200179	en	train	Other	Other	Other		3	Other
+762206044	en	train	Other	Other	Other		3	Other
+762340819	en	train	Other	Other	Other		3	Other
+762546428	en	train	Other	Other	Other		3	Other
+762956953	en	train	Other	Other	Other		3	Other
+763114850	en	train	Other	Other	Other	Other	3	Other
+763260610	en	train	Other	Other	Other		3	Other
+763280007	en	train	Migration	Migration	Migration		3	Migration
+763412406	en	train	Other	Other	Other	Other	3	Other
+763440871	en	train	Other	Other	Other		3	Other
+764518567	en	train	Other	Other	Other		3	Other
+764609985	en	train	Other	Other	Other		3	Other
+764664283	en	train	Other	Other	Other		3	Other
+764715911	en	train	Other	Other	Other		3	Other
+765029945	en	train	Migration	Migration	Migration		3	Migration
+765197039	en	train	Other	Other	Other		3	Other
+765385479	en	train	Other	Other	Other		3	Other
+765913191	en	train	Other	Other	Other		3	Other
+765953146	en	train	Other	Other	Other		3	Other
+765982381	en	train	Other	Other	Other		3	Other
+766084411	en	train	Migration	Migration	Migration		3	Migration
+766632016	en	train	Other	Other	Other		3	Other
+766942310	en	train	Other	Other	Other		3	Other
+767129999	en	train	Migration	Migration	Migration		3	Migration
+769427494	en	train	Other	Other	Other		3	Other
+769682854	en	train	Other	Other	Other		3	Other
+769752554	en	train	Other	Other	Other		3	Other
+769962236	en	train	Other	Other	Other		3	Other
+769962328	en	train	Other	Other	Other	Other	3	Other
+770156173	en	train	Other	Other	Other		3	Other
+770156851	en	train	Other	Other	Other	Other	3	Other
+770221823	en	train	Other	Other	Other	Other	3	Other
+770376380	en	train	Other	Other	Other	Other	3	Other
+770581969	en	train	Other	Other	Other		3	Other
+770877978	en	train	Other	Other	Other		3	Other
+770938827	en	train	Other	Other	Other		3	Other
+770945799	en	train	Other	Other	Other		3	Other
+770956434	en	train	Other	Other	Other		3	Other
+771254016	en	train	Other	Other	Other		3	Other
+771406408	en	train	Other	Other	Other		3	Other
+771546417	en	train	Other	Other	Other		3	Other
+771879020	en	train	Other	Other	Other		3	Other
+772836731	en	train	Other	Other	Other		3	Other
+772947654	en	train	Other	Other	Other	Other	3	Other
+773520636	en	train	Other	Other	Other	Other	3	Other
+773650987	en	train	Other	Other	Other		3	Other
+773937361	en	train	Other	Other	Other		3	Other
+774007496	en	train	Other	Other	Other		3	Other
+774145019	en	train	Other	Other	Russia-Ukraine_War	Other	2	Other
+774637726	en	train	Russia-Ukraine_War	Other	Russia-Ukraine_War	Other	2	Other
+774904810	en	train	Other	Other	Other		3	Other
+775448623	en	train	Other	Other	Other		3	Other
+776049384	en	train	Other	Other	Other		3	Other
+776126299	en	train	Other	Other	Other		3	Other
+776368676	en	train	Other	Other	Other		3	Other
+776373795	en	train	Other	Other	Other		3	Other
+776385494	en	train	Other	Other	Other		3	Other
+776535164	en	train	Other	Other	Other		3	Other
+776616374	en	train	Other	Other	Other		3	Other
+777488669	en	train	Other	Other	Other		3	Other
+777720051	en	train	Other	Other	Other		3	Other
+777785889	en	train	Other	Other	Other	Other	3	Other
+777869943	en	train	Other	Other	Other		3	Other
+778094905	en	train	Other	Other	Other		3	Other
+778139122	en	train	Other	Other	Other		3	Other
+778358096	en	train	Other	Other	Other		3	Other
+778507244	en	train	Other	Other	Other		3	Other
+778664280	en	train	Other	Other	Other		3	Other
+778730964	en	train	Other	Other	Other		3	Other
+779309765	en	train	Other	Other	Other		3	Other
+779394730	en	train	Other	Other	Other		3	Other
+780414700	en	train	Other	Other	Other		3	Other
+780619695	en	train	Other	Other	Other		3	Other
+780786973	en	train	Other	Other	Other	Other	3	Other
+780787440	en	train	Other	Other	Other		3	Other
+781577820	en	train	Other	Other	Other		3	Other
+781672902	en	train	Other	Other	Other	Other	3	Other
+781768042	en	train	Other	Other	Other	Other	3	Other
+781847297	en	train	Other	Other	Other		3	Other
+782017101	en	train	Other	Other	Other		3	Other
+782086447	en	train	Other	Other	Other		3	Other
+782149032	en	train	Other	Other	Other		3	Other
+782149225	en	train	Other	Other	Other		3	Other
+782448403	en	train	Other	Other	Other		3	Other
+783702663	en	train	Other	Other	Other		3	Other
+783774960	en	train	Other	Other	Other	Other	3	Other
+784143418	en	train	Other	Other	Other		3	Other
+784382409	en	train	Other	Other	Other		3	Other
+785331076	en	train	Other	Other	Other		3	Other
+785801366	en	train	Other	Other	Other		3	Other
+786004130	en	train	Other	Other	Other		3	Other
+786250729	en	train	Other	Other	Other		3	Other
+786527921	en	train	Other	Other	Other		3	Other
+786731884	en	train	Other	Other	Other		3	Other
+786919720	en	train	Other	Other	Other		3	Other
+787002327	en	train	Other	Other	Other		3	Other
+787085939	en	train	Other	Other	Other		3	Other
+787142429	en	train	Other	Other	Other		3	Other
+787529309	en	train	Other	Other	Other		3	Other
+787668628	en	train	Other	Other	Other		3	Other
+787730392	en	train	Other	Other	Other		3	Other
+787759779	en	train	Other	Other	Other		3	Other
+787955075	en	train	Other	Other	Other		3	Other
+787966255	en	train	Other	Other	Other		3	Other
+788056108	en	train	Other	Other	Other	Other	3	Other
+788173482	en	train	Other	Other	Other		3	Other
+788271400	en	train	Other	Other	Other		3	Other
+788273361	en	train	Other	Other	Other		3	Other
+788626289	en	train	Other	Other	Other		3	Other
+788726416	en	train	Other	Other	Other		3	Other
+788816478	en	train	Other	Other	Other		3	Other
+788847916	en	train	Other	Other	Other		3	Other
+788900262	en	train	Other	Other	Other		3	Other
+789121265	en	train	Other	Other	Other		3	Other
+789121798	en	train	Other	Other	Other		3	Other
+789370909	en	train	Other	Other	Other		3	Other
+789370998	en	train	Other	Other	Other		3	Other
+789454337	en	train	Other	Other	Other		3	Other
+789512681	en	train	Other	Other	Other		3	Other
+789615291	en	train	Other	Other	Other		3	Other
+789753303	en	train	Other	Other	Other		3	Other
+790266787	en	train	Other	Other	Other		3	Other
+790483991	en	train	Other	Other	Other		3	Other
+790499380	en	train	Other	Other	Other		3	Other
+790665855	en	train	Other	Other	Other		3	Other
+790666929	en	train	Other	Other	Other		3	Other
+790667730	en	train	Other	Other	Other		3	Other
+790677230	en	train	Other	Other	Other		3	Other
+790720480	en	train	Other	Other	Other		3	Other
+790720714	en	train	Other	Other	Other		3	Other
+790777028	en	train	Other	Other	Other		3	Other
+793467906	en	train	Other	Other	Other		3	Other
+793534424	en	train	Other	Other	Other		3	Other
+793921939	en	train	Other	Other	Other	Other	3	Other
+794141509	en	train	Other	Other	Other		3	Other
+794344513	en	train	Other	Other	Other		3	Other
+795079843	en	train	Other	Other	Other		3	Other
+795379208	en	train	Other	Other	Other		3	Other
+795689901	en	train	Migration	Migration	Migration		3	Migration
+795693029	en	train	Migration	Migration	Migration		3	Migration
+795703371	en	train	Migration	Migration	Migration		3	Migration
+798244842	en	train	Other	Other	Other		3	Other
+814777937	en	train	Other	Other	Other		3	Other
+821744708	en	train	Other	Other	Other		3	Other
+832908730	en	train	Other	Other	Other		3	Other
+832908905	en	train	Other	Other	Other		3	Other
+832908978	en	train	Other	Other	Other		3	Other
+832910505	en	train	Other	Other	Other		3	Other
+832913316	en	train	Other	Other	Other		3	Other
+832913653	en	train	Other	Other	Other		3	Other
+832916492	en	train	Other	Other	Other		3	Other
+832916508	en	train	Other	Other	Other		3	Other
+832917532	en	train	Other	Other	Other		3	Other
+832917778	en	train	Other	Other	Other		3	Other
+832959523	en	train	Other	Other	Other		3	Other
+833032367	en	train	Other	Other	Other		3	Other
+833036489	en	train	Other	Other	Other		3	Other
+833039623	en	train	Other	Other	Other		3	Other
+833042063	en	train	Other	Other	Other		3	Other
+999000124	en	train	Other	Other	Other		3	Other
+999000125	en	train	Other	Other	Other		3	Other
+999000133	en	train	Other	Other	Other	Other	3	Other
+999000135	en	train	Migration	Migration	Migration		3	Migration
+999000136	en	train	Other	Other	Other	Other	3	Other
+999000142	en	train	Other	Other	Other	Other	3	Other
+999000145	en	train	Other	Other	Other		3	Other
+999000147	en	train	Other	Other	Other		3	Other
+999000149	en	train	Other	Other	Other		3	Other
+999000154	en	train	Other	Other	Other	Other	3	Other
+999000155	en	train	Other	Other	Other		3	Other
+999000158	en	train	Other	Other	Other	Other	3	Other
+999000159	en	train	Other	Other	Other		3	Other
+999000184	en	train	Other	Other	Other		3	Other
+999000312	en	train	Other	Other	Other		3	Other
+999000565	en	train	Other	Other	Other		3	Other
+999000599	en	train	Other	Other	Other		3	Other
+999000675	en	train	Other	Other	Other		3	Other
+999000849	en	train	Migration	Migration	Migration		3	Migration
+999000851	en	train	Other	Other	Other		3	Other
+999000858	en	train	Other	Other	Other		3	Other
+999000870	en	train	Migration	Migration	Migration		3	Migration
+999000874	en	train	Other	Other	Other		3	Other
+999000878	en	train	Other	Other	Other		3	Other
+999000880	en	train	Migration	Migration	Migration		3	Migration
+999000894	en	train	Migration	Migration	Migration		3	Migration
+999001033	en	train	Other	Other	Other		3	Other
+999001188	en	train	Migration	Migration	Migration		3	Migration
+999001211	en	train	Other	Other	Other		3	Other
+999001226	en	train	Other	Other	Other	Other	3	Other
+999001241	en	train	Migration	Migration	Migration		3	Migration
+999001256	en	train	Other	Other	Other		3	Other
+999001259	en	train	Other	Other	Other		3	Other
+999001280	en	train	Other	Other	Other		3	Other
+999001287	en	train	Other	Other	Other		3	Other
+999001290	en	train	Other	Other	Other		3	Other
+999001293	en	train	Other	Other	Other		3	Other
+999001296	en	train	Other	Other	Other		3	Other
+999001297	en	train	Migration	Migration	Migration		3	Migration
+999001299	en	train	Other	Other	Other		3	Other
+999001323	en	train	Other	Other	Other		3	Other
+999001419	en	train	Other	Other	Other		3	Other
+999001619	en	train	Other	Other	Other		3	Other
+999001621	en	train	Other	Other	Other		3	Other
+999001970	en	train	Other	Other	Other		3	Other
+232	fr	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+233	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+234	fr	dev	Migration	Migration	Migration		3	Migration
+238	fr	dev	Other	Other	Other		3	Other
+2310	fr	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2312	fr	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2317	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2319	fr	dev	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2325	fr	dev	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2326	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2329	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2332	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2337	fr	dev	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2339	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2341	fr	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2344	fr	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2360	fr	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2361	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Climate_Change	Russia-Ukraine_War	2	Russia-Ukraine_War
+2367	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2371	fr	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2377	fr	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2378	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2386	fr	dev	Russia-Ukraine_War	Other	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2388	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2391	fr	dev	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2394	fr	dev	Climate_Change	Climate_Change	Other	Climate_Change	2	Climate_Change
+23100	fr	dev	Other	Other	Other		3	Other
+23113	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23119	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23121	fr	dev	Climate_Change	Abortion	Climate_Change	Climate_Change	2	Climate_Change
+23124	fr	dev	COVID-19	Other		COVID-19	1	COVID-19
+23127	fr	dev	Migration	Migration	Migration		3	Migration
+23132	fr	dev	Other	Other	Other	Other	3	Other
+23133	fr	dev	Abortion	Abortion	Abortion		3	Abortion
+23136	fr	dev	Other	Other	Other		3	Other
+23140	fr	dev	Other	Other	Other		3	Other
+23144	fr	dev	Other	Other	Other	Other	3	Other
+23146	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23149	fr	dev	Other	Other	Other		3	Other
+23152	fr	dev	Other	Other	Other		3	Other
+23156	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23161	fr	dev	Other	Other	Other		3	Other
+23165	fr	dev	Other	Other	Other		3	Other
+23172	fr	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+23173	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23175	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23177	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23179	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23184	fr	dev	Other	Other	Other		3	Other
+23187	fr	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23192	fr	dev	Migration	Migration	Migration		3	Migration
+23193	fr	dev	Other	Other	Other	Other	3	Other
+23194	fr	dev	Other	Other	Other		3	Other
+23208	fr	dev	Other	Other	Other	Other	3	Other
+331	fr	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+332	fr	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+333	fr	test	Abortion	Abortion	Abortion		3	Abortion
+334	fr	test	Other	Other	Other	Other	3	Other
+335	fr	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+336	fr	test	Migration	Migration	Migration		3	Migration
+337	fr	test	Migration	Other	Migration	Migration	2	Migration
+338	fr	test	Other	Other	Other		3	Other
+339	fr	test	Other	Other	Other		3	Other
+3310	fr	test	Other	Other	Other		3	Other
+3311	fr	test	Other	Other	Other		3	Other
+3312	fr	test	Other	Other	Other	Other	3	Other
+3313	fr	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3314	fr	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3315	fr	test	Other	Other	Other		3	Other
+3316	fr	test	Migration	Migration	Migration		3	Migration
+3317	fr	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3318	fr	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3319	fr	test	Other	Other	Other	Other	3	Other
+3320	fr	test	Other	Migration	Other	Other	2	Other
+3321	fr	test	Other	Other	Other		3	Other
+3322	fr	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3323	fr	test	Other	Other	Other		3	Other
+3324	fr	test	Migration	Migration	Migration		3	Migration
+3325	fr	test	COVID-19	Abortion	COVID-19	COVID-19	2	COVID-19
+3326	fr	test	Abortion	Abortion	Abortion		3	Abortion
+3327	fr	test	Other	Other	Other		3	Other
+3328	fr	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3329	fr	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3330	fr	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3331	fr	test	Other	Other	Other	Other	3	Other
+3332	fr	test	Other	Migration	Migration	Migration	2	Migration
+3333	fr	test	Other	Other	Other		3	Other
+3334	fr	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3335	fr	test	Migration	Migration	Migration		3	Migration
+3336	fr	test	Other	Other	Migration	Migration	2	Migration
+3337	fr	test	Other	Other	Other		3	Other
+3338	fr	test	Other	Abortion	Other	Other	2	Other
+3339	fr	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3340	fr	test	Other	Other	Other		3	Other
+3341	fr	test	Other	Other	Other		3	Other
+3342	fr	test	Other	Other	Other		3	Other
+3343	fr	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3344	fr	test	Other	Other	Other		3	Other
+3345	fr	test	Other	Other	Other		3	Other
+3346	fr	test	Other	Other	Other		3	Other
+3347	fr	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3348	fr	test	Other	Other	Other		3	Other
+3349	fr	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3350	fr	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+231	fr	train	Other	Other	Other		3	Other
+235	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+236	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+237	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+239	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2311	fr	train	Other	Other	Other		3	Other
+2313	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2314	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2315	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2316	fr	train	Other	Other	Other	Other	3	Other
+2318	fr	train	COVID-19	COVID-19	COVID-19	COVID-19	3	COVID-19
+2320	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2321	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2322	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2323	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2324	fr	train	Migration	Migration	Migration		3	Migration
+2327	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2328	fr	train	Other	Other	Other		3	Other
+2330	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2331	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2333	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2334	fr	train	Other	Other	Other		3	Other
+2335	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2336	fr	train	Other	Other	Other	Other	3	Other
+2338	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2340	fr	train	Migration	Migration	Migration		3	Migration
+2342	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+2343	fr	train	Migration	Migration	Migration		3	Migration
+2345	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2346	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2347	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2348	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2349	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2350	fr	train	Other	Other	Other		3	Other
+2351	fr	train	COVID-19	COVID-19	COVID-19	Other	3	COVID-19
+2352	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2353	fr	train	Migration	Migration	Migration		3	Migration
+2354	fr	train	COVID-19	Abortion	COVID-19	COVID-19	2	COVID-19
+2355	fr	train	Other	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2356	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2357	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2358	fr	train	Migration	Migration	Migration	Migration	3	Migration
+2359	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2362	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2363	fr	train	Other	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2364	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2365	fr	train	Climate_Change	Other	Climate_Change	Other	2	Other
+2366	fr	train	Other	Other	Other	Other	3	Other
+2368	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+2369	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2370	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2372	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2373	fr	train	Climate_Change	Climate_Change	Other	Climate_Change	2	Climate_Change
+2374	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2375	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2376	fr	train	Migration	Abortion	Other	Other	1	Other
+2379	fr	train	Other	Other	Other		3	Other
+2380	fr	train	Other	Other	Other		3	Other
+2381	fr	train	Other	Other	Other	Other	3	Other
+2382	fr	train	Other	Other	Other		3	Other
+2383	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2384	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2385	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2387	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2389	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2390	fr	train	Other	Other	Other	Other	3	Other
+2392	fr	train	Other	Abortion	Other	Climate_Change	2	Climate_Change
+2393	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+2395	fr	train	Migration	Migration	Migration		3	Migration
+2396	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2397	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2398	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2399	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+23101	fr	train	Other	Other	Other		3	Other
+23102	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+23103	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+23104	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+23105	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+23106	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+23107	fr	train	Other	Other	Other	Other	3	Other
+23108	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+23109	fr	train	Abortion	Abortion	Abortion		3	Abortion
+23110	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+23111	fr	train	Migration	Migration	Migration		3	Migration
+23112	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23114	fr	train	Migration	Migration	Migration		3	Migration
+23115	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+23116	fr	train	Abortion	Abortion	Abortion		3	Abortion
+23117	fr	train	Abortion	Abortion	Abortion		3	Abortion
+23118	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23120	fr	train	Migration	Migration	Migration		3	Migration
+23122	fr	train	Other	Other	Other		3	Other
+23123	fr	train	Other	Other	Other	Other	3	Other
+23125	fr	train	Other	Other	Other		3	Other
+23126	fr	train	Migration	Migration	Migration		3	Migration
+23128	fr	train	Other	Other	Other		3	Other
+23129	fr	train	Other	Other	Other	Other	3	Other
+23130	fr	train	Other	Other	Other	Other	3	Other
+23131	fr	train	Other	Other	Other		3	Other
+23134	fr	train	Abortion	Abortion	Abortion		3	Abortion
+23135	fr	train	Other	Other	Other		3	Other
+23137	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23138	fr	train	Other	Other	Other	Other	3	Other
+23139	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+23141	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23142	fr	train	Abortion	Other	Other	Other	2	Other
+23143	fr	train	Climate_Change	Climate_Change	Climate_Change	Climate_Change	3	Climate_Change
+23145	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23147	fr	train	Other	Other	Other		3	Other
+23148	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23150	fr	train	Other	Other	Other		3	Other
+23151	fr	train	Other	Other	Other		3	Other
+23153	fr	train	Other	Other	Other	Other	3	Other
+23154	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23155	fr	train	Other	Other	Other	Other	3	Other
+23157	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23158	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23159	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23160	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+23162	fr	train	Other	Other	Other	Other	3	Other
+23163	fr	train	Other	Other	Other		3	Other
+23164	fr	train	Other	Other	Other		3	Other
+23166	fr	train	Other	Other	Other	Other	3	Other
+23167	fr	train	Other	Other	Other		3	Other
+23168	fr	train	Other	Other	Other	Other	3	Other
+23169	fr	train	Other	Other	Other		3	Other
+23170	fr	train	Other	Other	Other		3	Other
+23171	fr	train	Other	Other	Other	Other	3	Other
+23174	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23176	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23178	fr	train	Other	Other	Other		3	Other
+23180	fr	train	Other	Other	Other		3	Other
+23181	fr	train	Other	Other	Other		3	Other
+23182	fr	train	Other	Other	Other		3	Other
+23183	fr	train	Other	Other	Other		3	Other
+23185	fr	train	Other	Other	Other	Other	3	Other
+23186	fr	train	Migration	Migration	Migration		3	Migration
+23188	fr	train	Other	Other	Other	Other	3	Other
+23189	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+23190	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+23191	fr	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+23195	fr	train	Other	Other	Other		3	Other
+23196	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+23197	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+23198	fr	train	Other	Other	Other	Other	3	Other
+23199	fr	train	Other	Other	Other		3	Other
+23200	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23201	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23202	fr	train	Abortion	Abortion	Abortion		3	Abortion
+23203	fr	train	Other	Other	Other		3	Other
+23204	fr	train	Climate_Change	Climate_Change	Other	Climate_Change	2	Climate_Change
+23205	fr	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+23206	fr	train	Other	Other	Other		3	Other
+23207	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23209	fr	train	Other	Other	Other		3	Other
+23210	fr	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+23211	fr	train	Other	Other	Other		3	Other
+261	it	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2611	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2613	it	dev	Other	Other	Other		3	Other
+2615	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2620	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2621	it	dev	Migration	Other	Migration	Migration	2	Migration
+2628	it	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2631	it	dev	Migration	Migration	Migration		3	Migration
+2634	it	dev	Migration	Migration	Migration		3	Migration
+2636	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2639	it	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2640	it	dev	Other	Other	Other		3	Other
+2641	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+2644	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2648	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2652	it	dev	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2654	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2656	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2661	it	dev	Migration	Migration	Migration		3	Migration
+2664	it	dev	Other	Other	Other		3	Other
+2670	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2673	it	dev	Migration	Migration	Migration		3	Migration
+2674	it	dev	Climate_Change	Other	Other	Climate_Change	2	Climate_Change
+2676	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2679	it	dev	Other	Other	Other		3	Other
+2680	it	dev	Other	Other	Other		3	Other
+2681	it	dev	Other	Other	Other		3	Other
+2683	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2687	it	dev	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Climate_Change	2	Climate_Change
+2693	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2696	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2697	it	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+26100	it	dev	Migration	Migration	Migration		3	Migration
+26102	it	dev	Other	Other	Other		3	Other
+26109	it	dev	Other	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	1	Russia-Ukraine_War
+26110	it	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26111	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26116	it	dev	Migration	Migration	Migration		3	Migration
+26117	it	dev	Migration	Migration	Migration		3	Migration
+26120	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26122	it	dev	Migration	Migration	Migration		3	Migration
+26125	it	dev	Other	Other	Other		3	Other
+26132	it	dev	Migration	Migration	Migration		3	Migration
+26139	it	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+26141	it	dev	COVID-19	COVID-19		COVID-19	2	COVID-19
+26149	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26153	it	dev	Other	Other	Other		3	Other
+26167	it	dev	Other	Other	Other		3	Other
+26174	it	dev	Migration	Migration	Migration		3	Migration
+26176	it	dev	Migration	Migration	Migration		3	Migration
+26187	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26189	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26192	it	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+26196	it	dev	Other	Other	Other		3	Other
+26198	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26199	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26202	it	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+26207	it	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+26220	it	dev	Other	Other	Other		3	Other
+26222	it	dev	Other	Other	Other		3	Other
+26224	it	dev	Other	Other	Other		3	Other
+26226	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26227	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26233	it	dev	Migration	Migration	Migration		3	Migration
+26243	it	dev	Other	Other	Other		3	Other
+26244	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+26245	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26251	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26261	it	dev	Russia-Ukraine_War	Other	Russia-Ukraine_War	Other	2	Other
+26268	it	dev	Other	Other	Other		3	Other
+26269	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26273	it	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+26281	it	dev	Other	Russia-Ukraine_War	Other	Other	2	Other
+26296	it	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+26298	it	dev	Abortion	Migration	Migration	Migration	2	Migration
+26299	it	dev	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+26300	it	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+361	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+362	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+363	it	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+364	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+365	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+366	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+367	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+368	it	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+369	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3610	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3611	it	test	Migration	Migration	Migration		3	Migration
+3612	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3613	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3614	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3615	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3616	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3617	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3618	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3619	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3620	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3621	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+3622	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3623	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3624	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3625	it	test	Other	Other	Other		3	Other
+3626	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3627	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3628	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3629	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3630	it	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3631	it	test	Abortion	Abortion	Abortion		3	Abortion
+3632	it	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3633	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3634	it	test	Russia-Ukraine_War	Other	Other	Other	2	Other
+3635	it	test	Russia-Ukraine_War	Abortion	Other	Russia-Ukraine_War	1	Russia-Ukraine_War
+3636	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3637	it	test	Other	Other	Other		3	Other
+3638	it	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3639	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3640	it	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3641	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3642	it	test	Migration	Migration	Migration		3	Migration
+3643	it	test	Migration	Migration	Migration		3	Migration
+3644	it	test	Abortion	Abortion	Abortion		3	Abortion
+3645	it	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3646	it	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3647	it	test	Migration	Migration	Migration		3	Migration
+3648	it	test	Migration	Migration	Migration		3	Migration
+3649	it	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3650	it	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3651	it	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3652	it	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3653	it	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3654	it	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3655	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3656	it	test	Other	Other	Other		3	Other
+3657	it	test	Other	Other	Other		3	Other
+3658	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3659	it	test	Russia-Ukraine_War	Climate_Change	Climate_Change	Russia-Ukraine_War	2	Russia-Ukraine_War
+3660	it	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3661	it	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+262	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+263	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+264	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+265	it	train	Migration	Migration	Migration		3	Migration
+266	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+267	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+268	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+269	it	train	Migration	Migration	Migration		3	Migration
+2610	it	train	Migration	Migration	Migration		3	Migration
+2612	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2614	it	train	Migration	Migration	Migration		3	Migration
+2616	it	train	Migration	Migration	Migration		3	Migration
+2617	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2618	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2619	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2622	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2623	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2624	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2625	it	train	Other	Other	Other		3	Other
+2626	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2627	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2629	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2630	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2632	it	train	Migration	Migration	Migration		3	Migration
+2633	it	train	Climate_Change	Climate_Change	Russia-Ukraine_War	Climate_Change	2	Climate_Change
+2635	it	train	Other	Other	Other	Other	3	Other
+2637	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2638	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+2642	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2643	it	train	COVID-19	COVID-19	COVID-19	COVID-19	3	COVID-19
+2645	it	train	Migration	Migration	Migration		3	Migration
+2646	it	train	COVID-19	Abortion	Other	COVID-19	1	COVID-19
+2647	it	train	Other	Other	Other	Russia-Ukraine_War	3	Other
+2649	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+2650	it	train	Other	Other	Russia-Ukraine_War	Other	2	Other
+2651	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2653	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2655	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2657	it	train	Migration	Migration	Migration		3	Migration
+2658	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2659	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2660	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2662	it	train	Other	Other	Other		3	Other
+2663	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2665	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2666	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2667	it	train	Migration	Migration	Migration		3	Migration
+2668	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2669	it	train	Migration	Migration	Migration		3	Migration
+2671	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2672	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2675	it	train	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Climate_Change	2	Climate_Change
+2677	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2678	it	train	Russia-Ukraine_War	Climate_Change	Russia-Ukraine_War	Climate_Change	2	Climate_Change
+2682	it	train	Other	Other	Other		3	Other
+2684	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2685	it	train	Migration	Migration	Migration		3	Migration
+2686	it	train	Migration	Migration	Migration		3	Migration
+2688	it	train	Other	Other	Other		3	Other
+2689	it	train	Migration	Migration	Migration		3	Migration
+2690	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2691	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2692	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2694	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2695	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2698	it	train	Other	Other	Other	Other	3	Other
+2699	it	train	Migration	Migration	Migration		3	Migration
+26101	it	train	Russia-Ukraine_War	Other	Other	Other	2	Other
+26103	it	train	Other	Other	Other		3	Other
+26104	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26105	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+26106	it	train	Other	Other	Other		3	Other
+26107	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26108	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26112	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26113	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26114	it	train	Migration	Migration	Migration		3	Migration
+26115	it	train	Climate_Change	Other	Other	Other	2	Other
+26118	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26119	it	train	Other	Other	Other	Russia-Ukraine_War	3	Other
+26121	it	train	Other	Other	Other	Other	3	Other
+26123	it	train	Migration	Migration	Migration		3	Migration
+26124	it	train	Other	Other	Other		3	Other
+26126	it	train	Russia-Ukraine_War	Climate_Change	Russia-Ukraine_War	Other	2	Other
+26127	it	train	Other	Other	Other	Other	3	Other
+26128	it	train	COVID-19	COVID-19	COVID-19	COVID-19	3	COVID-19
+26129	it	train	COVID-19	COVID-19	Other	COVID-19	2	COVID-19
+26130	it	train	Other	Other	Other		3	Other
+26131	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26133	it	train	Other	Other	Other		3	Other
+26134	it	train	Climate_Change	Climate_Change	Russia-Ukraine_War	Climate_Change	2	Climate_Change
+26135	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26136	it	train	Other	Other	Other		3	Other
+26137	it	train	Migration	Migration	Migration		3	Migration
+26138	it	train	Other	Other	Other	Other	3	Other
+26140	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26142	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26143	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26144	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26145	it	train	Migration	Migration	Migration		3	Migration
+26146	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26147	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26148	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26150	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26151	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26152	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26154	it	train	Other	Other	Other		3	Other
+26155	it	train	Migration	Migration	Migration		3	Migration
+26156	it	train	Other	Other	Other		3	Other
+26157	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26158	it	train	Other	Other	Other		3	Other
+26159	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26160	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26161	it	train	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+26162	it	train	Climate_Change	Climate_Change	Other	Climate_Change	2	Climate_Change
+26163	it	train	Other	Other	Other	Other	3	Other
+26164	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26165	it	train	Migration	Migration	Migration		3	Migration
+26166	it	train	Other	Other	Other		3	Other
+26168	it	train	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+26169	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26170	it	train	Climate_Change	Climate_Change	Other	Climate_Change	2	Climate_Change
+26171	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26172	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26173	it	train	Migration	Migration	Migration		3	Migration
+26175	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26177	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26178	it	train	Other	Other	Other	Other	3	Other
+26179	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26180	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26181	it	train	Other	Other	Other		3	Other
+26182	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26183	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26184	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26185	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26186	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+26188	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26190	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26191	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26193	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26194	it	train	Migration	Migration	Migration	Migration	3	Migration
+26195	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26197	it	train	Other	Other	Other	Other	3	Other
+26200	it	train	Russia-Ukraine_War	Migration	Other	Russia-Ukraine_War	1	Russia-Ukraine_War
+26201	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26203	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26204	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+26205	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26206	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26208	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26209	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26210	it	train	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+26211	it	train	Other	Other	Other		3	Other
+26212	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26213	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26214	it	train	Other	Other	Other	Other	3	Other
+26215	it	train	Other	Other	Other		3	Other
+26216	it	train	Other	Other	Other		3	Other
+26217	it	train	Other	Other	Other		3	Other
+26218	it	train	Other	Other	Other		3	Other
+26219	it	train	Other	Other	Other	Other	3	Other
+26221	it	train	Other	Other	Other		3	Other
+26223	it	train	Other	Other	Other		3	Other
+26225	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26228	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26229	it	train	Other	Other	Other	Other	3	Other
+26230	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26231	it	train	Migration	Migration	Migration	Migration	3	Migration
+26232	it	train	Other	Other	Other		3	Other
+26234	it	train	Other	Other	Other		3	Other
+26235	it	train	Other	Other	Other	Other	3	Other
+26236	it	train	Migration	Migration	Migration		3	Migration
+26237	it	train	Migration	Migration	Migration		3	Migration
+26238	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26239	it	train	Migration	Migration	Migration		3	Migration
+26240	it	train	Migration	Migration	Migration		3	Migration
+26241	it	train	Migration	Other	Migration	Migration	2	Migration
+26242	it	train	Other	Other	Other		3	Other
+26246	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26247	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26248	it	train	Other	Abortion	Other	Other	2	Other
+26249	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26250	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26252	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+26253	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26254	it	train	Other	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+26255	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26256	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26257	it	train	COVID-19	COVID-19	COVID-19	COVID-19	3	COVID-19
+26258	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+26259	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26260	it	train	Other	Abortion	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+26262	it	train	Other	Other	Other		3	Other
+26263	it	train	Other	Other	Other		3	Other
+26264	it	train	Other	Other	Other		3	Other
+26265	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26266	it	train	Other	Abortion	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+26267	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26270	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+26271	it	train	Other	Other	Other	Other	3	Other
+26272	it	train	Other	Other	Other		3	Other
+26274	it	train	Migration	Migration	Migration		3	Migration
+26275	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26276	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26277	it	train	Other	Other	Other		3	Other
+26278	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26279	it	train	Other	Other	Other		3	Other
+26280	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26282	it	train	Other	Other	Other		3	Other
+26283	it	train	Migration	Migration	Migration		3	Migration
+26284	it	train	Other	Other	Other		3	Other
+26285	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+26286	it	train	Other	Other	Other		3	Other
+26287	it	train	Russia-Ukraine_War	Other	Russia-Ukraine_War	Other	2	Other
+26288	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26289	it	train	Other	Other	Other		3	Other
+26290	it	train	Migration	Migration	Migration		3	Migration
+26291	it	train	Other	Other	Other		3	Other
+26292	it	train	Other	Other	Other		3	Other
+26293	it	train	Other	Other	Climate_Change	Climate_Change	2	Climate_Change
+26294	it	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+26295	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+26297	it	train	Other	Other	Other	Other	3	Other
+26301	it	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+26302	it	train	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+26303	it	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+256	pl	dev	Migration	Other	Other	Other	2	Other
+258	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+259	pl	dev	Migration	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2512	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2513	pl	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2517	pl	dev	Other	Other	Other		3	Other
+2518	pl	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2522	pl	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2525	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2527	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2530	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2536	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2538	pl	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2541	pl	dev	Other	Other	Other		3	Other
+2543	pl	dev	Other	Other	Other	Other	3	Other
+2553	pl	dev	Other	Other	Other		3	Other
+2563	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2564	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War		Russia-Ukraine_War	2	Russia-Ukraine_War
+2566	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2575	pl	dev	Abortion	Abortion	Abortion		3	Abortion
+2577	pl	dev	Abortion	Abortion	Abortion		3	Abortion
+2581	pl	dev	Abortion	Abortion	Abortion		3	Abortion
+2582	pl	dev	Abortion	Abortion	Abortion		3	Abortion
+2583	pl	dev	Abortion	Abortion	Abortion		3	Abortion
+2585	pl	dev	Abortion	Abortion	Abortion		3	Abortion
+2586	pl	dev	Abortion	Abortion	Abortion		3	Abortion
+2587	pl	dev	Other	Other	Other		3	Other
+2589	pl	dev	Other	Other	Other		3	Other
+2594	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2598	pl	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25100	pl	dev	Other	Other	Other		3	Other
+25121	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25122	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25123	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25129	pl	dev	Other	Other	Other		3	Other
+25131	pl	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+25135	pl	dev	Other	Other	Other		3	Other
+25136	pl	dev	Other	Other	Other		3	Other
+25144	pl	dev	Other	Other	Other		3	Other
+25145	pl	dev	Other	Other	Other		3	Other
+25147	pl	dev	Other	Other	Other		3	Other
+25150	pl	dev	Other	Other	Other	Other	3	Other
+25153	pl	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+25158	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25161	pl	dev	Other	Other	Other		3	Other
+25165	pl	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25166	pl	dev	Other	Other	Other		3	Other
+25171	pl	dev	Other	Other	Other	Other	3	Other
+25189	pl	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+25190	pl	dev	Climate_Change	Other	Climate_Change	Climate_Change	2	Climate_Change
+351	pl	test	Abortion	Abortion	Abortion		3	Abortion
+352	pl	test	Abortion	Abortion	Abortion		3	Abortion
+353	pl	test	Abortion	Abortion	Abortion		3	Abortion
+354	pl	test	Abortion	Abortion	Abortion		3	Abortion
+355	pl	test	Abortion	Abortion	Other	Other	2	Other
+356	pl	test	Migration	Other	Other	Other	2	Other
+357	pl	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+358	pl	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+359	pl	test	Other	Other	Other		3	Other
+3510	pl	test	Migration	Migration	Russia-Ukraine_War	Other	2	Other
+3511	pl	test	Other	Other	Other		3	Other
+3512	pl	test	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+3513	pl	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3514	pl	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3515	pl	test	Other	Other	Other	Other	3	Other
+3516	pl	test	Abortion	Abortion	Abortion		3	Abortion
+3517	pl	test	Other	Other	Other		3	Other
+3518	pl	test	Abortion	Other	Abortion	Abortion	2	Abortion
+3519	pl	test	Other	Other	Other		3	Other
+3520	pl	test	Other	Other	Other		3	Other
+3521	pl	test	Migration	Migration	Migration		3	Migration
+3522	pl	test	Russia-Ukraine_War	Other	Other	Other	2	Other
+3523	pl	test	Other	Other	Other		3	Other
+3524	pl	test	Other	Other	Other		3	Other
+3525	pl	test	Other	Other	Other		3	Other
+3526	pl	test	Other	Other	Other		3	Other
+3527	pl	test	Other	Other	Other		3	Other
+3528	pl	test	Migration	Migration	Migration		3	Migration
+3529	pl	test	Other	Other	Other	Other	3	Other
+3530	pl	test	Other	Other	Other	Other	3	Other
+3531	pl	test	Other	Other	Other		3	Other
+3532	pl	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3533	pl	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3534	pl	test	Migration	Migration	Migration		3	Migration
+3535	pl	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3536	pl	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3537	pl	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3538	pl	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3539	pl	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3540	pl	test	Other	Other	Other		3	Other
+3541	pl	test	Other	Other	Other		3	Other
+3542	pl	test	Other	Other	Other		3	Other
+3543	pl	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3544	pl	test	Other	Other	Other		3	Other
+3545	pl	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3546	pl	test	COVID-19	COVID-19	Other	COVID-19	2	COVID-19
+3547	pl	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+251	pl	train	Russia-Ukraine_War	Other	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+252	pl	train	Other	Other	Other	Russia-Ukraine_War	3	Other
+253	pl	train	Other	Other	Other		3	Other
+254	pl	train	Other	Other	Other		3	Other
+255	pl	train	Other	Other	Other	Other	3	Other
+257	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2510	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2511	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2514	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2515	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2516	pl	train	Other	Other	Other		3	Other
+2519	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2520	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2521	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2523	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2524	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2526	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2528	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2529	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2531	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2532	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2533	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2534	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2535	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2537	pl	train	Other	Other	Other	Climate_Change	3	Other
+2539	pl	train	Other	Other	Other		3	Other
+2540	pl	train	Climate_Change	Abortion	Other	Climate_Change	1	Climate_Change
+2542	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2544	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2546	pl	train	COVID-19	Abortion	Russia-Ukraine_War	COVID-19	1	COVID-19
+2547	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2548	pl	train	Migration	Migration	Migration		3	Migration
+2549	pl	train	Russia-Ukraine_War	Migration	Migration	Migration	2	Migration
+2550	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2551	pl	train	Other	Other	Other	Other	3	Other
+2552	pl	train	Migration	Migration	Migration		3	Migration
+2554	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2555	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2556	pl	train	Migration	Migration	Migration		3	Migration
+2557	pl	train	Russia-Ukraine_War	Abortion	Other	Other	1	Other
+2558	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2559	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2560	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2561	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2562	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2565	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2567	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2568	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2569	pl	train	Other	Other	Other		3	Other
+2570	pl	train	Abortion	Abortion	Abortion		3	Abortion
+2571	pl	train	Abortion	Abortion	Abortion		3	Abortion
+2572	pl	train	Abortion	Abortion	Abortion		3	Abortion
+2573	pl	train	Abortion	Abortion	Abortion		3	Abortion
+2574	pl	train	Abortion	Abortion	Abortion		3	Abortion
+2576	pl	train	Abortion	Abortion	Abortion		3	Abortion
+2578	pl	train	Abortion	Abortion	Abortion		3	Abortion
+2579	pl	train	Abortion	Abortion	Abortion		3	Abortion
+2580	pl	train	Abortion	Abortion	Abortion		3	Abortion
+2584	pl	train	Abortion	Abortion	Abortion		3	Abortion
+2588	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2590	pl	train	Other	Other	Other		3	Other
+2591	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2592	pl	train	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2593	pl	train	Other	Other	Other		3	Other
+2595	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2596	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2597	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2599	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25101	pl	train	Other	Other	Other		3	Other
+25102	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25103	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25104	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25105	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25106	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25107	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25108	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25109	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25110	pl	train	Other	Other	Other		3	Other
+25111	pl	train	Migration	Migration	Migration		3	Migration
+25112	pl	train	Other	Other	Migration	Other	2	Other
+25113	pl	train	Other	Other	Other		3	Other
+25114	pl	train	Other	Other	Other	Other	3	Other
+25115	pl	train	Other	Abortion	Other	Other	2	Other
+25116	pl	train	Migration	Migration	Migration		3	Migration
+25117	pl	train	Other	Other	Other		3	Other
+25118	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25119	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25120	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25124	pl	train	Other	Other	Other		3	Other
+25125	pl	train	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+25126	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25127	pl	train	Abortion	Abortion	Abortion		3	Abortion
+25128	pl	train	Other	Other	Other	Other	3	Other
+25130	pl	train	Other	Other	Other		3	Other
+25132	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+25133	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+25134	pl	train	Other	Other	Other	Climate_Change	3	Other
+25137	pl	train	Other	Other	Other	Other	3	Other
+25138	pl	train	Other	Other	Other		3	Other
+25139	pl	train	Other	Other	Other	Other	3	Other
+25140	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25141	pl	train	Abortion	Abortion	Abortion		3	Abortion
+25142	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25143	pl	train	Other	Other	Other		3	Other
+25146	pl	train	Russia-Ukraine_War	Abortion	Other	Other	1	Other
+25148	pl	train	Other	Other	Other	Other	3	Other
+25149	pl	train	Other	Other	Other		3	Other
+25151	pl	train	Other	Other	Other	Other	3	Other
+25152	pl	train	Other	Other	Other	Other	3	Other
+25154	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+25155	pl	train	Other	Other	Other		3	Other
+25156	pl	train	Migration	Migration	Russia-Ukraine_War	Migration	2	Migration
+25157	pl	train	Migration	Migration	Migration		3	Migration
+25159	pl	train	Other	Other	Other		3	Other
+25160	pl	train	Other	Other	Climate_Change	Climate_Change	2	Climate_Change
+25162	pl	train	Other	Other	Other		3	Other
+25163	pl	train	Other	Other	Other		3	Other
+25164	pl	train	Climate_Change	Other	Other	Climate_Change	2	Climate_Change
+25167	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25168	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25169	pl	train	Other	Other	Other		3	Other
+25170	pl	train	Other	Other	Other		3	Other
+25172	pl	train	Other	Other	Other		3	Other
+25173	pl	train	Other	Other	Other		3	Other
+25174	pl	train	Russia-Ukraine_War	Migration	Russia-Ukraine_War	Migration	2	Migration
+25175	pl	train	Migration	Migration	Migration		3	Migration
+25176	pl	train	Other	Other	Other	Other	3	Other
+25177	pl	train	Other	Other	Other	Other	3	Other
+25178	pl	train	Other	Other	Other		3	Other
+25179	pl	train	Other	Other	Other		3	Other
+25180	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+25181	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+25182	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25183	pl	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+25184	pl	train	Other	Other	Other		3	Other
+25185	pl	train	Migration	Migration	Migration		3	Migration
+25186	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+25187	pl	train	Other	Other	Other	Other	3	Other
+25188	pl	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+25191	pl	train	Other	Other	Other		3	Other
+25192	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25193	pl	train	Other	Other	Other		3	Other
+25194	pl	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+25195	pl	train	Other	Other	Other		3	Other
+241	ru	dev	Other	Other	Other		3	Other
+244	ru	dev	Other	Other	Other		3	Other
+2410	ru	dev	Other	Other	Other	Other	3	Other
+2412	ru	dev	Other	Other	Other		3	Other
+2415	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2417	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2421	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2424	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2426	ru	dev	Other	Other	Other		3	Other
+2430	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2434	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2438	ru	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+2440	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2449	ru	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2452	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2464	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2466	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2470	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2475	ru	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2476	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2481	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2492	ru	dev	Other	Other	Other	Other	3	Other
+2494	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2497	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2499	ru	dev	Russia-Ukraine_War	Abortion	Other	Russia-Ukraine_War	1	Russia-Ukraine_War
+24107	ru	dev	Other	Other	Other	Other	3	Other
+24109	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24112	ru	dev	Other	Other	Other		3	Other
+24113	ru	dev	COVID-19	COVID-19	COVID-19		3	COVID-19
+24121	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24123	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24130	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24131	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24135	ru	dev	Other	Russia-Ukraine_War	Other	Other	2	Other
+24138	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24140	ru	dev	Other	Other	Other		3	Other
+24150	ru	dev	Abortion	Abortion	Abortion		3	Abortion
+24154	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24156	ru	dev	Abortion	Abortion	Abortion		3	Abortion
+24166	ru	dev	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+24167	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24169	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24171	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24172	ru	dev	Abortion	Abortion	Abortion		3	Abortion
+24174	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24180	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Other	Other	2	Other
+24187	ru	dev	Russia-Ukraine_War	Abortion	Other	Russia-Ukraine_War	1	Russia-Ukraine_War
+24188	ru	dev	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+24191	ru	dev	Russia-Ukraine_War	Other	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+341	ru	test	Other	Other	Other		3	Other
+342	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+343	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+344	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+345	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+346	ru	test	Migration	Migration	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+347	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+348	ru	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+349	ru	test	Migration	Other	Other	Other	2	Other
+3410	ru	test	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+3411	ru	test	Other	Other	Other		3	Other
+3412	ru	test	Other	Other	Other	Other	3	Other
+3413	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3414	ru	test	Other	Other	Other		3	Other
+3415	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3416	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3417	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3418	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3419	ru	test	Other	Other	Other		3	Other
+3420	ru	test	Other	Other	Other		3	Other
+3421	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3422	ru	test	Other	Other	Other		3	Other
+3423	ru	test	Other	Other	Other		3	Other
+3424	ru	test	Other	Other	Other		3	Other
+3425	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3426	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3427	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3428	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3429	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3430	ru	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3431	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3432	ru	test	Other	Abortion	Other	Other	2	Other
+3433	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3434	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3435	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3436	ru	test	Other	Other	Other		3	Other
+3437	ru	test	Other	Other	Other		3	Other
+3438	ru	test	Other	Other	Other		3	Other
+3439	ru	test	Other	Other	Other		3	Other
+3440	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3441	ru	test	Other	Other	Other		3	Other
+3442	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3443	ru	test	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+3444	ru	test	Other	Other	Other		3	Other
+3445	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3446	ru	test	Other	Other	Other		3	Other
+3447	ru	test	Other	Other	Other		3	Other
+3448	ru	test	Other	Other	Other		3	Other
+3449	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3450	ru	test	Other	Other	Other		3	Other
+3451	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+3452	ru	test	COVID-19	COVID-19	COVID-19		3	COVID-19
+3453	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3454	ru	test	Other	Other	Other		3	Other
+3455	ru	test	Other	Other	Other		3	Other
+3456	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3457	ru	test	Other	Other	Other		3	Other
+3458	ru	test	Other	Other	Other		3	Other
+3459	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3460	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3461	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3462	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3463	ru	test	Other	Other	Other		3	Other
+3464	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3465	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3466	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3467	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3468	ru	test	Migration	Migration	Migration		3	Migration
+3469	ru	test	Migration	Migration	Migration		3	Migration
+3470	ru	test	Migration	Migration	Migration		3	Migration
+3471	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+3472	ru	test	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+242	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+243	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+245	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+246	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+247	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+248	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+249	ru	train	Other	Other	Other	Russia-Ukraine_War	3	Other
+2411	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2413	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2414	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2416	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2418	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2419	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2420	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2422	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+2423	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2425	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2427	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2428	ru	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2429	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2431	ru	train	Other	Abortion	Other	Other	2	Other
+2432	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2433	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2435	ru	train	Migration	Migration	Migration		3	Migration
+2436	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2437	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2439	ru	train	Other	Other	Other		3	Other
+2441	ru	train	Russia-Ukraine_War	Other	Other	Other	2	Other
+2442	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2443	ru	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2444	ru	train	Other	Other	Other		3	Other
+2445	ru	train	Migration	Migration	Migration		3	Migration
+2446	ru	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2447	ru	train	Migration	Migration	Migration	Migration	3	Migration
+2448	ru	train	Russia-Ukraine_War	Abortion	Other	Russia-Ukraine_War	1	Russia-Ukraine_War
+2450	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2451	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2453	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2454	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2455	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2456	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2457	ru	train	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+2458	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2459	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2460	ru	train	Other	Other	Other	Other	3	Other
+2461	ru	train	Other	Other	Other		3	Other
+2462	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2463	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2465	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2467	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2468	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2469	ru	train	Migration	Migration	Migration		3	Migration
+2471	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2472	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2473	ru	train	Other	Other	Other		3	Other
+2474	ru	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2477	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2478	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2479	ru	train	Other	Other	Other	Russia-Ukraine_War	3	Other
+2480	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2482	ru	train	Other	Other	Other	Russia-Ukraine_War	3	Other
+2483	ru	train	Climate_Change	Climate_Change	Climate_Change		3	Climate_Change
+2484	ru	train	Other	Other	Other	Climate_Change	3	Other
+2485	ru	train	Other	Other	Other	Other	3	Other
+2486	ru	train	Other	Other	Other		3	Other
+2487	ru	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2488	ru	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+2489	ru	train	Russia-Ukraine_War	Other	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+2490	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2491	ru	train	Migration	Migration	Migration		3	Migration
+2493	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2495	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2496	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+2498	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24100	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24101	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24102	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24103	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+24104	ru	train	Other	Other	Other	Russia-Ukraine_War	3	Other
+24105	ru	train	Other	Other	Other		3	Other
+24106	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24108	ru	train	Other	Other	Other		3	Other
+24110	ru	train	Other	Other	Russia-Ukraine_War	Other	2	Other
+24111	ru	train	Other	Abortion	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+24114	ru	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+24115	ru	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+24116	ru	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+24117	ru	train	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+24118	ru	train	Other	Other	Other		3	Other
+24119	ru	train	Other	Other	Other		3	Other
+24120	ru	train	Other	Other	Other		3	Other
+24122	ru	train	Russia-Ukraine_War	Other	Other	Other	2	Other
+24124	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24125	ru	train	Other	Other	Other		3	Other
+24126	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24127	ru	train	Other	Other	Other	Other	3	Other
+24128	ru	train	Russia-Ukraine_War	Other	Other	Other	2	Other
+24129	ru	train	Other	Other	Other		3	Other
+24132	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24133	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24134	ru	train	Other	Other	Other	Russia-Ukraine_War	3	Other
+24136	ru	train	Russia-Ukraine_War	Abortion	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+24137	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24139	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24141	ru	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+24142	ru	train	COVID-19	COVID-19	COVID-19		3	COVID-19
+24143	ru	train	Other	Other	Other		3	Other
+24144	ru	train	Other	Other	Other	Other	3	Other
+24145	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24146	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24147	ru	train	Abortion	Abortion	Abortion		3	Abortion
+24148	ru	train	Abortion	Abortion	Abortion		3	Abortion
+24149	ru	train	Abortion	Abortion	Abortion		3	Abortion
+24151	ru	train	Abortion	Abortion	Abortion		3	Abortion
+24152	ru	train	Abortion	Abortion	Abortion		3	Abortion
+24153	ru	train	Abortion	Abortion	Abortion		3	Abortion
+24155	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+24157	ru	train	Abortion	Abortion	Abortion		3	Abortion
+24158	ru	train	Other	Other	Other	Other	3	Other
+24159	ru	train	Abortion	Abortion	Abortion		3	Abortion
+24160	ru	train	Abortion	Abortion	Abortion		3	Abortion
+24161	ru	train	Other	Other	Other		3	Other
+24162	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24163	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24164	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24165	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24168	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24170	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War	3	Russia-Ukraine_War
+24173	ru	train	Other	Other	Other	Other	3	Other
+24175	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24176	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24177	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24178	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24179	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24181	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Russia-Ukraine_War		3	Russia-Ukraine_War
+24182	ru	train	Other	Other	Other	Other	3	Other
+24183	ru	train	Russia-Ukraine_War	Other	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+24184	ru	train	Russia-Ukraine_War	Russia-Ukraine_War	Other	Russia-Ukraine_War	2	Russia-Ukraine_War
+24185	ru	train	Russia-Ukraine_War	Other	Russia-Ukraine_War	Russia-Ukraine_War	2	Russia-Ukraine_War
+24186	ru	train	Migration	Migration	Migration		3	Migration
+24189	ru	train	Other	Other	Other	Russia-Ukraine_War	3	Other
+24190	ru	train	Other	Other	Other		3	Other

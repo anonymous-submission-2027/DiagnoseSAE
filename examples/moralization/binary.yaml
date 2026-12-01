@@ -1,0 +1,15 @@
+# Task 1: binary moralisation detection (test split, 1,584 snippets). Run:
+#   CORPUS=... MODEL_DIR=... diagnose-sae extract binary.yaml && diagnose-sae ladder binary.yaml
+loader: loader.py:binary
+loader_args:
+  data: ${CORPUS}
+  split: test
+prompts: prompts/binary.yaml          # arms: manual (definition + checklist), basic (definition only)
+unit: document
+model:
+  profile: google/gemma-4-E4B-it
+  dir: ${MODEL_DIR}
+  device: mps
+ladder: {n_perm: 2000, n_cov: 1000, n_gain_perm: 200, seed: 0, folds: {n_splits: 4, n_repeats: 3}}
+extract: {n_miss: 5}
+out: ../../results/moralization/gemma/binary

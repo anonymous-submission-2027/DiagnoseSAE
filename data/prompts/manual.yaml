@@ -1,0 +1,440 @@
+# The annotation manual shown to the model: per task an instruction and, per label, a
+# definition, an example and (persuasion) a span hint.
+# Sources: genre/framing/persuasion are condensed from J. Piskorski, N. Stefanovitch et al.,
+# "News Categorization, Framing and Persuasion Techniques: Annotation Guidelines",
+# JRC132862, European Commission Joint Research Centre, 2023; `example` fields quote it.
+# Topic is from J. Piskorski et al., ACL 2023, pp. 3001-3022 (Table 3, Section 4.1).
+# Task instructions + per-label definitions/examples/span-hints for
+# prompting.py (load_label_config()). Add a sibling file + --label-config to
+# support another dataset instead of editing prompting.py.
+#
+# genre/framing/persuasion: condensed from the SemEval-2023 Task 3 annotation
+# manual (Piskorski, Stefanovitch et al., "News Categorization, Framing and
+# Persuasion Techniques: Annotation Guidelines", JRC132862, EC JRC, 2023).
+# `example` is a verbatim quote (Sections 4/5/6); `span_hint` (persuasion
+# only) compresses that technique's "WHAT TO ANNOTATE" note (Section 6).
+# Examples illustrate one label each, not an exhaustive/exclusive reading of
+# that text -- the manual itself reuses articles across dimensions.
+#
+# topic: not in the JRC manual, no gold labels released anywhere in
+# semeval2023task3bundle-v4. Sourced from Piskorski et al., "Multilingual
+# Multifaceted Understanding of Online News in Terms of Genre, Framing and
+# Persuasion Techniques", ACL 2023, pp. 3001-3022, Table 3 + Section 4.1.
+# Prompt-construction only, no scoring; no `example` field (paper gives none).
+
+genre:
+  instruction: >-
+    Determine whether the article is: an opinion piece; aims at objective news reporting; or is a satire piece.
+    ONLY ONE NEWS CATEGORY should be assigned to a given news article.
+    In the case of news articles that contain citations and opinions of others (i.e., not of the author) the decision
+    whether to label such an article as Opinion or Reporting should in principle depend on what the reader thinks the intent
+    of the author of the article was.
+    In order to make this decision simpler, the following rules should be applied:
+    articles that contain even a single sentence (could even be the title) that is an opinion of the author or suggests
+    that the author has some opinion on the specific matter should be labelled as Opinion;
+    articles containing a speech or an interview with a single politician or expert, who provides her/his opinions should
+    be labelled as Opinion;
+    articles that 'report' what a single politician or expert said in an interview, conference, debate, etc. should be
+    labelled as Opinion as well;
+    articles that provide a comprehensive overview (spectrum) of what many different politicians and experts said on a
+    specific matter (e.g., in a debate), including their opinions, and without any opinion of the author, should be
+    labelled as Reporting.
+  labels:
+    opinion:
+      definition: >-
+        The article expresses what someone thinks or feels about a topic and tries to persuade readers
+        to adopt a position, or to change their thinking, feeling, or actions. This includes: articles
+        containing even a single sentence (possibly just the title) that is the author's own opinion;
+        a speech or interview with a single politician/expert giving their views; a 'report' of what a
+        single politician/expert said; a comprehensive overview of several politicians'/experts' views
+        that also includes the author's own opinion or analysis; and commentary/analysis pieces in general.
+      example: >-
+        The government of Alberta has re-introduced its Education Act, which addresses the issue of student
+        bullying in schools. The bill affirms that students are entitled to learning environments that
+        are welcoming, caring, respectful and safe. The government is to be commended both for its process
+        in engaging the community, and for the resulting new provisions.
+    reporting:
+      definition: >-
+        The article aims at objective news reporting: discovering, selecting, and presenting the relevant
+        facts into a comprehensive story, without the author injecting their own opinion. This includes
+        a comprehensive overview of what several different politicians/experts said on a matter (e.g.
+        in a debate), including their opinions, as long as the author adds no opinion or analysis of their
+        own.
+      example: >-
+        Costa Rica's Juan Santamaria International Airport reopened on Thursday hours after a Boeing 757-200
+        cargo aircraft operated by DHL made an emergency landing and skidded off the runway, separating
+        its tail, aviation authorities said.
+    satire:
+      definition: >-
+        A factually incorrect article whose intent is not to deceive but to call out, ridicule, or expose
+        behaviour seen as shameful, corrupt, or otherwise bad. It deliberately exposes real individuals,
+        organisations, or events to ridicule, mimicking true articles while using hyperbole, absurdity,
+        obscenity, or irony for humorous or critical effect. (A single satirical-sounding sentence inside
+        an otherwise normal article does NOT make the whole article satire.)
+      example: >-
+        Bank Of England Governor Mervyn King is a Queen, Says Fed Chairman Ben Bernanke. During last night's
+        appearance on the American David Letterman Show, Fed Chairman Ben Bernanke let slip that Bank
+        of England (BOE) Governor, Mervyn King, enjoys wearing women's clothing.
+framing:
+  instruction: >-
+    Determine one or more framing dimensions used in the article.
+    A frame is the perspective under which an issue or a piece of news is presented (e.g., economy, morality, safety, etc.).
+    The task consists of determining which framing dimension(s) are used in the text.
+    Zero, one, or several may apply.
+    The article's own main topic can itself count as a framing dimension and should be annotated as such.
+  labels:
+    Economic:
+      definition: >-
+        Costs, benefits, or other financial implications.
+      example: >-
+        In some ways, immigration improves our economy by adding labourers, taxpayers and consumers, and
+        in other ways immigration detracts from our economy by increasing the number of students, health
+        care recipients and other beneficiaries of public services.
+    Capacity_and_resources:
+      definition: >-
+        The availability of physical, human, or financial resources, and the capacity of current systems.
+      example: >-
+        Dining on the likes of lab-grown meat or ground-up insects could lead to big savings in carbon
+        emissions and water, as well as freeing up land for nature.
+    Morality:
+      definition: >-
+        Religious or ethical implications.
+      example: >-
+        The group asked the Shehbaz Sharif regime to play a constructive role in defusing ethnic and religious
+        conflicts, and strive for improved relations with the border nations.
+    Fairness_and_equality:
+      definition: >-
+        The balance or distribution of rights, responsibilities, and resources.
+      example: >-
+        The report painted a grim picture of exacerbated inequality across every part of society.
+    Legality_Constitutionality_and_jurisprudence:
+      definition: >-
+        Rights, freedoms, and authority of individuals, corporations, and government.
+      example: >-
+        US officials have announced plans to ease tough sanctions imposed on Cuba by former President
+        Donald Trump.
+    Policy_prescription_and_evaluation:
+      definition: >-
+        Discussion of specific policies aimed at addressing a problem.
+      example: >-
+        The U.S. Congress and the Colorado legislature must develop effective and well-enforced immigration
+        policies that will restrict the number of people who migrate here legally and illegally.
+    Crime_and_punishment:
+      definition: >-
+        The effectiveness and implications of laws and their enforcement.
+      example: >-
+        With strong IP laws, the chances of counterfeit drugs reaching the market are considerably lower
+        as these laws provide greater means of tracking the supply chain through trademarks, trade secrets,
+        and licensing agreements.
+    Security_and_defense:
+      definition: >-
+        Threats to the welfare of the individual, community, or nation.
+      example: >-
+        Turkey opposed the Finnish and the Swedish bids to join Nato, describing Sweden as a "hatchery"
+        for terrorist organisations.
+    Health_and_safety:
+      definition: >-
+        Health care, sanitation, and public safety.
+      example: >-
+        Numerous studies have shown that moving towards a plant-based diet has benefits for both health
+        and the planet.
+    Quality_of_life:
+      definition: >-
+        Threats and opportunities for the individual's wealth, happiness, and well-being.
+      example: >-
+        An estimated 2.2 billion children worldwide are growing up facing the impacts of the climate crisis,
+        even though they have the right to healthy and nutritious food, good physical, mental and social
+        health, and access to knowledge.
+    Cultural_identity:
+      definition: >-
+        Traditions, customs, or values of a social group in relation to a policy issue.
+      example: >-
+        It's true that all forms of immigration exert influence over our economic and cultural make-up.
+    Public_opinion:
+      definition: >-
+        Attitudes and opinions of the general public, including polling and demographics.
+      example: >-
+        Public support for [this] is still insufficient and poorly targeted to the deep energy renovations
+        that are needed to achieve climate targets.
+    Political:
+      definition: >-
+        Considerations related to politics and politicians, including lobbying, elections, and attempts
+        to sway voters.
+      example: >-
+        Climate policy has famously played a role in toppling three prime ministers in a decade.
+    External_regulation_and_reputation:
+      definition: >-
+        International reputation or foreign policy.
+      example: >-
+        It will be far more palatable if the offer comes from an international organisation such as the
+        United Nations, even if that means South Korea's supplies need to be redirected and packaged up
+        in this way.
+persuasion:
+  instruction: >-
+    Identify any persuasion techniques used in the article, together with the text spans in the article in which they occur.
+    By default one should apply the 'conservative approach' to the annotation of persuasion techniques, i.e., if one has
+    doubts whether a given text fragment contains a persuasion technique, then it is NOT TO BE ANNOTATED.
+    By default, one should select the minimal amount of text to annotate in case of doubts whether to include a longer text
+    fragment or not.
+    One should AVOID PERSONAL BIAS, i.e., one's OWN EMOTIONS AND OPINIONS on the specific topic being discussed in the text
+    HAVE NOTHING TO DO WITH the ANNOTATION of the articles.
+    One should NOT CONFUSE PERSUASION TECHNIQUE DETECTION WITH FACT-CHECKING. A given text fragment might contain a claim
+    that is known to be true, but that does not imply there are no persuasion techniques to annotate in this particular text
+    fragment.
+    Do not rely on outside/background knowledge about the topic to decide whether a technique applies -- base the decision
+    only on the text itself.
+    Irony is not itself a persuasion technique, but is often used to attack someone's reputation or to make some other point
+    covered by the taxonomy below -- if so, label it with whichever technique it actually serves.
+  labels:
+    Name_Calling-Labeling:
+      definition: >-
+        Directing a loaded, insulting or demeaning label (or one meant to evoke fear, hate, desire, or
+        love) at an individual, group, or object, characterising the target without a real argument.
+      example: >-
+        "Fascist" Anti-Vax Riot Sparks COVID Outbreak in Australia.
+      span_hint: >-
+        The noun phrase, adjective, and/or name that constitutes the label. Include quotation marks if
+        used.
+    Guilt_by_Association:
+      definition: >-
+        Attacking a target by claiming a link or equivalence between it and another individual, group,
+        or event with an unquestionable negative (or, symmetrically, positive) reputation -- the archetypal
+        case is comparison to Hitler/the Nazis, but the technique is not limited to that comparison. Distinct
+        from Name_Calling-Labeling, which insults/labels the target directly without invoking any other
+        entity's actions.
+      example: >-
+        Do you know who else was doing that? Hitler!
+      span_hint: >-
+        The part of text that refers to an entity and a mention of someone else (considered evil/negative)
+        doing the same or similar thing; the target's own activity may be implicit.
+    Doubt:
+      definition: >-
+        Casting doubt on a target's character, competence, professional background, or credibility, or
+        on the likely success of their actions/plans, instead of engaging with the substance of their
+        argument.
+      example: >-
+        This task is quite complex. Is his professional background, experience and the time left sufficient
+        to accomplish the task at hand?
+      span_hint: >-
+        Only the text fragment that questions the credibility, and the object whose credibility is being
+        questioned. No need to include the full context.
+    Appeal_to_Hypocrisy:
+      definition: >-
+        Attacking a target's reputation by charging them with hypocrisy or inconsistency -- e.g. noting
+        they did in the past what they now criticise, or hold contradictory positions ('tu quoque'). Distinct
+        from Whataboutism, which distracts by introducing an unrelated topic rather than attacking the
+        target's own consistency directly; can be seen as a specific case of Doubt.
+      example: >-
+        How can you demand that I eat less meat to reduce my carbon footprint if you yourself drive a
+        big SUV and fly for holidays to Bali?
+      span_hint: >-
+        The text phrase embracing a certain activity, and the other phrase used as an argument to accuse
+        the former of hypocrisy.
+    Questioning_the_Reputation:
+      definition: >-
+        Undermining a target's overall reputation, moral character, or behaviour via strong negative claims,
+        regardless of whether those claims are true; includes pre-emptively discrediting an opponent before
+        they have spoken ('poisoning the well'). Focuses on overall reputation and moral character, whereas
+        Doubt questions competence, capability, or credibility specifically -- though this technique can
+        itself be seen as one specific type of Doubt.
+      example: >-
+        My opponent has a record of lying and trying to cover her dishonest dealings with a pleasant smile.
+        Don't let her convince you to believe her words.
+      span_hint: >-
+        Only the text fragments that refer to something negative being mentioned about the person/group/object.
+    Flag_Waving:
+      definition: >-
+        Justifying or promoting an idea by extolling the pride of, or highlighting the benefit for, a
+        group (nation, race, gender, party, etc.) -- an appeal to group loyalty rather than to logic.
+      example: >-
+        We should make America great again, and restrict the immigration laws.
+      span_hint: >-
+        The part of the text that refers to patriotism or other group-related values, and the conclusion/action
+        it supports, if present.
+    Appeal_to_Authority:
+      definition: >-
+        Giving weight to a claim mainly by stating that some authority (person or organisation, whether
+        or not a genuine expert on the topic) is the source or endorser of it, capitalising on their perceived
+        authority rather than on argument. Includes self-reference as an authority.
+      example: >-
+        Richard Dawkins, an evolutionary biologist and perhaps the foremost expert in the field, says
+        that evolution is true. Therefore, it's true.
+      span_hint: >-
+        The part of the text that refers to the authority (and potentially their statement/opinion/action),
+        and the conclusion it supports, if present.
+    Appeal_to_Popularity:
+      definition: >-
+        Giving weight to an idea by claiming that 'everybody' (or a large majority) agrees with it, or
+        that 'nobody' opposes it.
+      example: >-
+        Everyone is going to get the new smart phone when it comes out this weekend.
+      span_hint: >-
+        The part of the text that refers to something a majority does or seems to widely support (or that
+        nobody opposes), together with the conclusion it supports.
+    Appeal_to_Values:
+      definition: >-
+        Giving weight to an idea by linking it to values the audience sees as positive (tradition, religion,
+        ethics, fairness, liberty, democracy, etc.), used as an authoritative reference to support or
+        reject an argument.
+      example: >-
+        We always did it according to the ten commandments.
+      span_hint: >-
+        The part of the text that refers to values, including the conclusion it supports if explicitly
+        stated.
+    Appeal_to_Fear-Prejudice:
+      definition: >-
+        Promoting or rejecting an idea by exploiting the audience's fear of, or repulsion toward, that
+        idea or its alternative.
+      example: >-
+        We must stop those refugees as they are terrorists.
+      span_hint: >-
+        The part of the text that refers to the fears or prejudices, e.g. of something that might happen.
+    Straw_Man:
+      definition: >-
+        Appearing to refute an opponent's argument by covertly replacing it with a distorted, exaggerated,
+        or misrepresented version, then attacking that easier-to-refute substitute instead.
+      example: >-
+        Referring to your claim that providing medicare for all citizens would be costly and a danger
+        to the free market, I infer that you don't care if people die from not having healthcare, so we
+        are not going to support your endeavour.
+      span_hint: >-
+        Usually the relevant context spans multiple sentences, but annotate only the text fragment (sentence
+        or part thereof) that introduces the distortion.
+    Red_Herring:
+      definition: >-
+        Diverting attention from the topic being discussed by introducing a different, irrelevant topic.
+        Straw_Man is a specific type of Red_Herring, since misrepresenting an opponent's argument also
+        distracts from the real one.
+      example: >-
+        Lately, there has been a lot of criticism regarding the quality of our product. We've decided
+        to have a new sale in response, so you can buy more at a lower cost!
+      span_hint: >-
+        Usually the relevant context spans multiple sentences, but annotate only the text fragment (sentence
+        or part thereof) that introduces the distraction.
+    Whataboutism:
+      definition: >-
+        Discrediting an opponent's position by introducing an unrelated topic or counter-accusation (often,
+        but not necessarily, implying hypocrisy or incompetence), instead of directly rebutting their
+        argument -- an attack on the argument, not on reputation. Distinct from Appeal_to_Hypocrisy (an
+        attack on reputation that stays on the same topic): e.g. 'the president is calling for us to resign
+        over this failure, but won't resign himself' is Appeal_to_Hypocrisy, while 'this president, who
+        wasn't even elected, can't handle this crisis' is Whataboutism.
+      example: >-
+        A nation deflects criticism of its recent human rights violations by pointing to the history of
+        slavery in the United States.
+      span_hint: >-
+        Usually the relevant context spans multiple sentences, but annotate only the text fragment (sentence
+        or part thereof) that introduces the distraction.
+    Causal_Oversimplification:
+      definition: >-
+        Assuming a single cause or reason for an outcome when multiple causes actually contributed to
+        it.
+      example: >-
+        President Trump has been in office for a month and gas prices have been skyrocketing. The rise
+        in gas prices is because of President Trump.
+      span_hint: >-
+        The minimal text fragment matching the logical pattern (or the false conclusion drawn from it)
+        -- not all parts of the pattern need be explicit.
+    False_Dilemma-No_Choice:
+      definition: >-
+        Presenting only two options for a problem when more actually exist ('either-or'), or asserting
+        that only one single course of action is possible at all.
+      example: >-
+        Either we raise new taxes, or the roads will become unusable.
+      span_hint: >-
+        The minimal text fragment matching the logical pattern -- not all parts of the pattern need be
+        explicit.
+    Consequential_Oversimplification:
+      definition: >-
+        Rejecting (or, symmetrically, supporting) a proposition by asserting -- without proof -- that
+        it will inevitably set off a chain of further, usually extreme, consequences ('slippery slope').
+      example: >-
+        If we allow same-sex marriage, we will soon see marriage between siblings or even marriages between
+        humans and animals!
+      span_hint: >-
+        The entire text fragment matching the "if A then B, C, D..." logical pattern.
+    Slogans:
+      definition: >-
+        A brief, striking, memorable phrase, often functioning as an emotional appeal, that may include
+        labelling or stereotyping.
+      example: >-
+        Make America great again!
+      span_hint: >-
+        The slogan only (not the conclusion it supports); include surrounding quotation marks if present.
+    Conversation_Killer:
+      definition: >-
+        A specific form of Loaded_Language: a word or phrase intended to shut down further critical thought
+        or discussion of a topic, often disguised as folk wisdom (e.g. 'that's just your opinion').
+      example: >-
+        That's just your opinion.
+      span_hint: >-
+        A minimal text span that triggers ending the conversation/discussion.
+    Appeal_to_Time:
+      definition: >-
+        Arguing that an action must be taken because the time for it has come -- the timeliness of the
+        action is itself the argument (e.g. 'act now!').
+      example: >-
+        If majority of the population does not get vaccinated within a month the pandemic will kill us!
+        So, we need to start vaccinations right now.
+      span_hint: >-
+        A minimal text span referring to the argument of time that calls for some action; annotate both
+        the call and the action.
+    Loaded_Language:
+      definition: >-
+        Using words or phrases with strong emotional connotations (positive or negative) to sway the reader,
+        in place of a substantive argument.
+      example: >-
+        How stupid and petty things have become in Washington
+      span_hint: >-
+        Only the phrase containing the loaded words themselves -- not the surrounding context. Extend the
+        span only while each added word still adds emotional load -- e.g. for "Russian invasion of Ukraine",
+        extend "invasion" to "Russian invasion" (adds load) but not further to "...of Ukraine" (adds none).
+    Obfuscation-Vagueness-Confusion:
+      definition: >-
+        Using deliberately unclear, ambiguous, or nonsensical wording so that what exactly is being claimed
+        -- and how it supports the conclusion -- cannot be pinned down.
+      example: >-
+        We will hex-develop the blockchain with AI-based interconnectors to maximize ROI.
+      span_hint: >-
+        The minimal text fragment that introduces the confusion -- may be a single word or a longer passage.
+    Exaggeration-Minimisation:
+      definition: >-
+        Representing something as excessively larger, better, or worse than it is, or conversely downplaying/minimising
+        its importance.
+      example: >-
+        Why did you fight her? I was not fighting with her; we were just playing.
+      span_hint: >-
+        The text fragment describing what is being downplayed or exaggerated, including the object of
+        criticism.
+    Repetition:
+      definition: >-
+        Repeating the same word, phrase, or claim multiple times in the hope that the repetition itself
+        will persuade.
+      example: >-
+        Stupid people are so annoying. They prove their stupidity by saying stupid things.
+      span_hint: >-
+        All text fragments that repeat the same message/information, including the first occurrence.
+topic:
+  instruction: >-
+    Determine which single broad topic of public interest the article is primarily about. Exactly one
+    label applies.
+  labels:
+    Abortion:
+      definition: >-
+        Abortion, including abortion-related legislation and policy debates.
+    Climate_Change:
+      definition: >-
+        Climate change: its causes, impacts, or climate policy.
+    COVID-19:
+      definition: >-
+        The COVID-19 pandemic: infections, public-health measures, vaccines, or its social/economic effects.
+    Migration:
+      definition: >-
+        Migration: immigration policy, migrants, or refugees.
+    Russia-Ukraine_War:
+      definition: >-
+        The Russia-Ukrainian war, including its build-up and events triggered by it.
+    Other:
+      definition: >-
+        Some other topic of public interest not covered above, e.g. a country-specific local event such
+        as a parliamentary election.

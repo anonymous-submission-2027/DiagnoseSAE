@@ -1,0 +1,16 @@
+# environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# user configuration and local data (see paths.example.yaml)
+paths.yaml
+semeval2023task3/
+outputs/
+activations/
+
+# outputs of the example scripts (activations, results, logs); see examples/moralization/README.md
+results/

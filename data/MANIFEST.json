@@ -1,0 +1,158 @@
+{
+  "files": {
+    "splits/folds.json": {
+      "sha256": "5b92144302b0a6e34c635de5686319f4214ec0123516d1870804f24dc3422c0e",
+      "rows": null
+    },
+    "topic_labels.tsv": {
+      "sha256": "7eb05ef3bc85c9e402a3502810fda2b44846f048e33753be79206f1c561e7012",
+      "rows": 1926
+    },
+    "label_words.yaml": {
+      "sha256": "ca806d23f8a6dba9473dbb6c01da1475f024dbb3d6ce36fa4a8f3d1dc6da6118",
+      "rows": null
+    },
+    "span_pools/random.jsonl": {
+      "sha256": "290175f2869d0405c8a9b5a775a9e496346300af7017e4196b7747d1ed2ed79a",
+      "rows": 5968
+    },
+    "span_pools/deepseek_fp.jsonl": {
+      "sha256": "57efd41e6b2896642d503e73b2118116e4f7dd97c30dba05926c13206b896f59",
+      "rows": 2945
+    },
+    "probe_orders/fold_probes.json": {
+      "sha256": "453a77ebe21ce6e66d6ea7b332dac11ada67031c7d4baec7ad77033baa9750cf",
+      "rows": 19
+    },
+    "prompts/templates.yaml": {
+      "sha256": "fbdf58d1c78933718cabc5d54ed268fdfcafed4d44b65bfbf954309d4923bdc7",
+      "rows": null
+    },
+    "prompts/manual.yaml": {
+      "sha256": "db4e4398081e5acbe8b17ff8dad7ef749eff431bde1df4e772480ce5475b8483",
+      "rows": null
+    },
+    "prompts/span_questions.yaml": {
+      "sha256": "bc6dbf9d0b4b08b7cb74401499b0c2fd22f0e91b1d59b18a8f6e544acefabe00",
+      "rows": null
+    }
+  },
+  "sources": {
+    "folds": [
+      {
+        "file": "folds_v2.json",
+        "sha256": "1dee87d5ac2d101bd761d71ab79789553583062a0a65016f1c468461bad3eeac"
+      }
+    ],
+    "topic": [
+      {
+        "file": "topic_predictions.tsv",
+        "sha256": "2a42f883921f042c6418db2fcb020ff9e1ec19948b566f279cde80e374570fb3"
+      }
+    ],
+    "labels": [
+      {
+        "file": "prompting_labels.yaml",
+        "sha256": "bfdcc2ada911b87da593dda638a2850900839e8eda64445f2b3a21d2b3021e00"
+      }
+    ],
+    "pool_random": [
+      {
+        "file": "random.jsonl",
+        "sha256": "1c751106eeec6e877a19eb860472be2b0266643d9aea4e69c3c2dba9dad48474"
+      }
+    ],
+    "pool_deepseek": [
+      {
+        "file": "deepseek_fp.jsonl",
+        "sha256": "2d502c79130b98bb89c3444a00e44f7c33047f22598ab6f3bf13ec21e57d353e"
+      },
+      {
+        "file": "deepseek_fp_train_recovered.jsonl",
+        "sha256": "22bd3b9f2080fe707d7586e51b643caebb92a63583715906ce23a002598d725c"
+      },
+      {
+        "file": "deepseek_fp_dev.jsonl",
+        "sha256": "b330a0501ed10b3d8e9e1f4b915c48272cce9888de20daa6e96dd1100e6de2e8"
+      }
+    ],
+    "probe_orders": [
+      {
+        "file": "fold_41it-chat-langid_last_all.json",
+        "sha256": "f1a4c0c0db51ae49276ca4527740b9c5b5c4a6a82c45bd9ee15461a5896aa2ce"
+      },
+      {
+        "file": "fold_41it-chat-full-genre_label_last_en.json",
+        "sha256": "190d1f388dabc95f0956361f3872d6c2c2df2e40c94bc401157b1c7554c94ece"
+      },
+      {
+        "file": "fold_41it-chat-topic_label_last_en.json",
+        "sha256": "5321c9d68ce4533baf488aab30cddec6ce00a712097c13668848f4f51a4fcda9"
+      },
+      {
+        "file": "fold_41it-chat-full-framing_label_last_en.json",
+        "sha256": "6838a8fab4910a59fd44e437a959258a6fd903120c55e5b0a9bc9324b1255d4a"
+      },
+      {
+        "file": "fold_41it-chat-full-genre_label_last_fr.json",
+        "sha256": "5e7ef8a4729d2f25d98c8bf6d4e066bf11610b78a50595ecc848facf0f218fff"
+      },
+      {
+        "file": "fold_41it-chat-topic_label_last_fr.json",
+        "sha256": "f1ff80aa1bbf5762229090ad311abc2a92c83accc7d0ea77307ed6d181171ae1"
+      },
+      {
+        "file": "fold_41it-chat-full-framing_label_last_fr.json",
+        "sha256": "09c220b392996114b7dba3368cad382ac2cf7c2397c908138a3d2dd91c99ec93"
+      },
+      {
+        "file": "fold_41it-chat-full-genre_label_last_de.json",
+        "sha256": "8f9101588d7f6150dab0074a6ebcb247cee2306da4577b8efedd5a70c79acfd9"
+      },
+      {
+        "file": "fold_41it-chat-topic_label_last_de.json",
+        "sha256": "1486cb8cb9d6934b97692a520574c367d3fd36bf26caf13670cec12fa1498799"
+      },
+      {
+        "file": "fold_41it-chat-full-framing_label_last_de.json",
+        "sha256": "f0bca6f98c416c10744e7569427590b5b2b341a85fd24daa72175cc0bde8fe16"
+      },
+      {
+        "file": "fold_41it-chat-full-genre_label_last_it.json",
+        "sha256": "4a1bc4b9cf8add08fde8be891d2a7b2af59076cfefe75af3ac8ff6a24210a3eb"
+      },
+      {
+        "file": "fold_41it-chat-topic_label_last_it.json",
+        "sha256": "39f1087e9386b32c6493075c12d841e7efca199d5acf20558cd8378a4374d9af"
+      },
+      {
+        "file": "fold_41it-chat-full-framing_label_last_it.json",
+        "sha256": "9b03abb6d209c35924171cd7eb04bfcfd3567cedc5835b1cbcc38f255fca41d2"
+      },
+      {
+        "file": "fold_41it-chat-full-genre_label_last_pl.json",
+        "sha256": "9e9510a41d400f8ce1d518dc9a12772cf9ca3734ba0840cd5b3a7d4b33208db2"
+      },
+      {
+        "file": "fold_41it-chat-topic_label_last_pl.json",
+        "sha256": "466fce5bcf9ccb15fd310255aae309f9ea4364463330e64a91a93757cbbe75cc"
+      },
+      {
+        "file": "fold_41it-chat-full-framing_label_last_pl.json",
+        "sha256": "d9ea1816cae5a6de9ddfac38e332c9158942e01db7eff89d9574a3be765b457f"
+      },
+      {
+        "file": "fold_41it-chat-full-genre_label_last_ru.json",
+        "sha256": "e781d9ac6b777931a63341fb5d014022f2d83f6e8236122ad657207eebb29f0d"
+      },
+      {
+        "file": "fold_41it-chat-topic_label_last_ru.json",
+        "sha256": "1da1125816e25e156d1d4bc48494b8c78d392e8f5b154057fac31bb64dd159e6"
+      },
+      {
+        "file": "fold_41it-chat-full-framing_label_last_ru.json",
+        "sha256": "5db127c846a9fabe3b6795a4878683f609fb554346b53f48b6d7c7b1e804bb08"
+      }
+    ]
+  }
+}

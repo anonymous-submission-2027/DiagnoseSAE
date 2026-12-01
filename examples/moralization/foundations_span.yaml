@@ -1,0 +1,15 @@
+# Task 3: moral foundation of one marked value expression (1,237 spans of the 538 snippets).
+# The chat head and the manual are one cached prefix (extract.prefix_cache); the ladder keeps spans of one snippet in
+# one fold and takes donors from other snippets (runner.ladder, unit span).
+loader: loader.py:foundations_span
+loader_args:
+  data: ${CORPUS}
+prompts: prompts/foundations_span.yaml        # arms: multi, multi_q, multi_qonly, yn_<Foundation>
+unit: span
+model:
+  profile: google/gemma-4-E4B-it
+  dir: ${MODEL_DIR}
+  device: mps
+ladder: {n_perm: 2000, n_cov: 1000, n_gain_perm: 200, seed: 0, folds: {n_splits: 4, n_repeats: 3}}
+extract: {n_miss: 5, prefix_cache: true}
+out: ../../results/moralization/gemma/foundations_span

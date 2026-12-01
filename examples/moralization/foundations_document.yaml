@@ -1,0 +1,13 @@
+# Task 2: moral foundations of a moralising snippet, document level (538 snippets, both splits).
+loader: loader.py:foundations_document
+loader_args:
+  data: ${CORPUS}
+prompts: prompts/foundations_document.yaml   # arms: multi (six-way, multi-label gold), yn_<Foundation> (six yes/no)
+unit: document
+model:
+  profile: google/gemma-4-E4B-it
+  dir: ${MODEL_DIR}
+  device: mps
+ladder: {n_perm: 2000, n_cov: 1000, n_gain_perm: 200, seed: 0, folds: {n_splits: 4, n_repeats: 3}}
+extract: {n_miss: 5}
+out: ../../results/moralization/gemma/foundations_document

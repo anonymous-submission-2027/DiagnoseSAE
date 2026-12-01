@@ -1,0 +1,48 @@
+# Moral foundations of a moralising snippet, document level: one six-way prompt (multi-label gold) and one
+# Ja/Nein question per foundation. The manual lists the six foundations with both poles.
+manual: |-
+  Aufgabe: Der folgende Textausschnitt enthält eine Moralisierung: Eine Aussage und die damit verbundene (oft implizite) Forderung werden mit Vokabular untermauert, das auf moralische Werte verweist. Bestimme, welche moralischen Werte nach der Moral Foundations Theory im Textausschnitt angeführt werden, um die Forderung zu unterstützen. Jeder Wert ist ein Dimensionspaar aus einem positiven und einem negativen Pol; ein Wert gilt als angeführt, wenn einer seiner beiden Pole angeführt wird (auch verneint, z. B. "nicht gerecht"). Wörter, die nicht zur Moralisierung beitragen, zählen nicht.
+
+  Liste der moralischen Werte:
+  - Fürsorge: andere schützen, sich um andere kümmern, anderen Gutes tun (Fürsorge, Zuwendung). Gegenteil (Schaden, Verletzung): anderen schaden oder andere verletzen, körperlich, seelisch oder psychisch. Beispiele: "Kinder brauchen Vertrauen und Liebe"; "Rassismus ist Unmenschlichkeit."
+  - Fairness: Gerechtigkeit, Gleichbehandlung, Gleichheit, Autonomie, Verhältnismäßigkeit. Gegenteil (Betrug, Unfairness): Ungerechtigkeit, Benachteiligung, Betrug, mangelnde Zusammenarbeit, Missachtung der Rechte oder der Autonomie anderer, Ungleichheit, Unverhältnismäßigkeit. Beispiele: "Wir müssen uns gegenüber unseren Mitbürgern gerecht verhalten."; "Sie haben die Menschen getäuscht und belogen."
+  - Loyalität: Loyalität zur eigenen Gruppe, Gruppenzugehörigkeit und Solidarität, Selbstaufopferung für die Gruppe, Patriotismus. Gegenteil (Verrat): Verrat an der eigenen Gruppe, Abtrünnigkeit, Illoyalität, Treuebruch. Beispiele: "In diesen Zeiten müssen wir zusammenhalten."; "Sie verraten die Interessen der Reservisten."
+  - Autorität: den Regeln einer Gesellschaft oder Hierarchie folgen, soziale Rollen erfüllen, sich Autoritäten unterordnen, Respekt vor sozialer Hierarchie, Tradition und Führung, Handlungshoheit. Gegenteil (Untergrabung von Autorität): Hierarchien infrage stellen, Rebellion gegen Autoritäten. Beispiele: "Auch Impfgegner müssen die Autorität des Staates anerkennen."; "Sie verstoßen gegen geltende Gesetze."
+  - Reinheit: Streben nach einem "edlen", "reinen", weniger "fleischlichen" Leben, z. B. Umweltschutz, Monogamie, gesunde Ernährung, sexuelle Enthaltsamkeit. Gegenteil (Verfall, Beschmutzung): Verunreinigung oder Entweihung des Körpers oder der Umwelt durch unmoralische Aktivitäten, z. B. Alkoholmissbrauch, Promiskuität, Umweltverschmutzung, Völlerei. Oft, aber nicht immer, mit religiösen Traditionen verbunden.
+  - Freiheit: die Freiheit, etwas zu tun; Selbstbestimmtheit. Gegenteil (Unterdrückung, Einschränkung): jemanden einschränken oder unterdrücken. Beispiele: "Die Regierung gefährdet die persönliche Freiheit."; "Die Gesetzesentwürfe beschneiden die Menschenrechte Geflüchteter."
+
+  Hinweis: Fairness und Loyalität liegen oft nah beieinander. Bei Loyalität geht es immer um das Verhalten gegenüber der eigenen Gruppe, bei Fairness um die faire Behandlung aller Menschen, unabhängig von ihrer Gruppenzugehörigkeit.
+classes:
+- Fürsorge
+- Fairness
+- Loyalität
+- Autorität
+- Reinheit
+- Freiheit
+arms:
+  multi:
+    template: |-
+      Textausschnitt:
+      {article}
+
+      Welche moralischen Werte werden im Textausschnitt angeführt? Nenne alle zutreffenden Werte aus der Liste, genau so geschrieben wie dort, und gib sonst nichts aus.
+      Antwort:
+  yn_{name}:
+    for_each:
+      name:
+      - Fürsorge
+      - Fairness
+      - Loyalität
+      - Autorität
+      - Reinheit
+      - Freiheit
+    template: |-
+      Textausschnitt:
+      {article}
+
+      Wird im Textausschnitt der Wert {name} (bzw. sein Gegenteil) angeführt? Antworte nur mit Ja oder Nein.
+      Antwort:
+    classes:
+    - Ja
+    - Nein
+    yesno: true
